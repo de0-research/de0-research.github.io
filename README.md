@@ -4,7 +4,7 @@ GitHub 트렌딩(오늘·이번 주·이번 달·전체 기간)과 누적 스타
 한 화면에서 보는 정적 홈페이지입니다. 모든 프로젝트를 **한국어 한 줄 설명 + 디제로 한줄평(왜 떴나·주의할 점·설치 난이도·대체/유사)** 과
 함께 보여 주고, 2~3개를 골라 나란히 비교할 수 있습니다.
 
-- 배포: GitHub Pages — https://baro222.github.io/de0-gitrank/
+- 배포: GitHub Pages — https://de0-research.github.io/
 - 무료 서브도메인 준비: `netlify.toml` 포함 — https://de0-gitrank.netlify.app/ (Netlify 연결 시)
 - 데이터: `data/trending.json` (매일 11:00 / 23:00 KST GitHub Actions 자동 갱신)
 - 구성: 제로 빌드 순수 HTML/CSS/JS (`index.html` · `styles.css` · `app.js` · `config.js`) + `assets/`
