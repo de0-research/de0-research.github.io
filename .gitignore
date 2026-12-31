@@ -1,0 +1,5 @@
+# QA 산출물 (로컬 보관용)
+qa_*.png
+__pycache__/
+*.pyc
+.DS_Store
