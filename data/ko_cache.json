@@ -1,7 +1,7 @@
 {
- "version": 1,
- "updated_at_kst": "2027-01-01 00:01 KST",
- "note": "GitRank v2 한국어 설명·이용 요금·인증·카테고리 캐시. scripts/fetch_trending.py 가 우선 사용한다.",
+ "version": 2,
+ "updated_at_kst": "2027-01-01 00:37 KST",
+ "note": "GitRank v3 한국어 캐시 — desc_ko(한 줄 설명) · why_hot(왜 떴나) · caveat(주의할 점) · difficulty(쉬움/보통/어려움) · alt(대체/유사) · category · pricing · auth. scripts/fetch_trending.py 가 우선 사용한다.",
  "entries": {
   "0x0funky/agent-sprite-forge": {
    "desc_hash": "797d8a761c04",
@@ -10,7 +10,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "요청 한 줄로 2D 게임 캐릭터·이동·맵을 만들고 브라우저에서 굴러가는 게임까지 뽑는 에이전트 스킬 — 자체 제작 데모가 확산.",
+   "caveat": "Claude Code·Codex 등 에이전트 구독 로그인이 있어야 동작하고, 결과물 품질은 연결한 모델에 좌우된다.",
+   "difficulty": "보통",
+   "alt": "shinyobjectz/raea, anhao/ai-pose-gallery-zh"
   },
   "996icu/996.ICU": {
    "desc_hash": "7e39507c644d",
@@ -19,7 +23,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "공개 캠페인 저장소 — 무료",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "중국 개발자의 과로 문화에 맞선 996.ICU 캠페인 저장소 — 2019년 이후 상징으로 남아 있다.",
+   "caveat": "캠페인 저장소로 2025-08 이후 정적 — 도구·라이브러리가 아니다.",
+   "difficulty": "쉬움",
+   "alt": "대체 없음(캠페인 저장소)"
   },
   "BaaRai/ARTEX": {
    "desc_hash": "4f7bc29a6751",
@@ -28,7 +36,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "AGPL-3.0 오픈소스 — 무료",
-   "auth_note": "모의 침투 에이전트 구동에 LLM API 키 필요"
+   "auth_note": "모의 침투 에이전트 구동에 LLM API 키 필요",
+   "why_hot": "증거 기반 결과를 내는 자율 AI 모의 침투 시스템 — 오리지널 Autumn-27/ARTEX의 커뮤니티 계승판.",
+   "caveat": "포크 수가 스타에 준할 만큼 파생이 많아 원본·파생 혼동 주의, 반드시 허가된 대상에만 사용.",
+   "difficulty": "어려움",
+   "alt": "KeygraphHQ/shannon, BitterSecurity/Decepticon"
   },
   "BitterSecurity/Decepticon": {
    "desc_hash": "339409d64065",
@@ -37,7 +49,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "자율 해킹 에이전트 구동에 LLM API 키 필요"
+   "auth_note": "자율 해킹 에이전트 구동에 LLM API 키 필요",
+   "why_hot": "레드팀을 위한 자율 해킹 에이전트 — 정찰부터 공격 시나리오까지 자동화 수요를 타고 상승.",
+   "caveat": "허가된 모의 침투에만 써야 하고, 구동에 LLM API 키가 필요하며 오작동 시 실제 피해가 날 수 있다.",
+   "difficulty": "어려움",
+   "alt": "KeygraphHQ/shannon, BaaRai/ARTEX"
   },
   "DietrichGebert/ponytail": {
    "desc_hash": "ff2e23908d2c",
@@ -46,7 +62,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "'방에서 제일 게으른 시니어 개발자'처럼 생각하게 만드는 스킬 — 최소 코드주의 밈 컨셉이 확산.",
+   "caveat": "스킬이 주는 관점 편향이 있어 실제 리뷰·테스트로 검증이 필요하다.",
+   "difficulty": "쉬움",
+   "alt": "addyosmani/agent-skills"
   },
   "EbookFoundation/free-programming-books": {
    "desc_hash": "ed51172122ea",
@@ -55,7 +75,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "CC-BY-4.0 공개 목록 — 무료",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "무료로 볼 수 있는 프로그래밍 책·강의 목록 — 여러 언어로 정리된 학습 자료 허브.",
+   "caveat": "링크 모음이라 책의 저작권·번역 상태와 최신성은 개별 확인이 필요하다.",
+   "difficulty": "쉬움",
+   "alt": "trimstray/the-book-of-secret-knowledge"
   },
   "Gamer92000/echo-dot-assist": {
    "desc_hash": "3cf86f2a3705",
@@ -64,7 +88,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "로컬 Home Assistant 연동 — 클라우드 계정 불필요"
+   "auth_note": "로컬 Home Assistant 연동 — 클라우드 계정 불필요",
+   "why_hot": "에코 도트를 클라우드 없이 로컬 홈어시스턴트 음성 위성으로 바꾸는 C 데몬 — 프라이버시·구독 회피 수요.",
+   "caveat": "펌웨어 개조 절차가 필요하고 지원 기기(Echo Dot 2·3, Echo 2)가 한정돼 있다.",
+   "difficulty": "어려움",
+   "alt": "ESPHome 직접 제작, Wyoming Satellite"
   },
   "Graphify-Labs/graphify": {
    "desc_hash": "31acc2e491f1",
@@ -73,7 +101,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "Claude Code·Cursor·Codex·Gemini CLI 로그인 필요"
+   "auth_note": "Claude Code·Cursor·Codex·Gemini CLI 로그인 필요",
+   "why_hot": "코드베이스·문서·SQL·PDF를 질의 가능한 지식 그래프로 바꾸는 스킬 — 로컬 AST 파싱을 강조.",
+   "caveat": "에이전트 로그인이 필요하고, 큰 저장소는 그래프 생성에 시간·토큰이 든다.",
+   "difficulty": "보통",
+   "alt": "ctags 기반 코드 인덱스, Sourcegraph"
   },
   "JuliusBrussee/caveman": {
    "desc_hash": "db63c4ffb83e",
@@ -82,7 +114,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "토큰은 적게, 답은 짧게 — 원문은 복원 가능한 코딩 에이전트용 압축 스킬·프록시.",
+   "caveat": "프록시가 대화·코드를 거쳐 가므로 민감 코드·키가 있는 환경에선 주의하고, 압축으로 맥락 손실이 있을 수 있다.",
+   "difficulty": "보통",
+   "alt": "mksglu/context-mode"
   },
   "KeygraphHQ/shannon": {
    "desc_hash": "fa781262b5dd",
@@ -91,7 +127,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "AGPL-3.0 오픈소스 — 도구 자체는 무료",
-   "auth_note": "취약점 분석 실행에 LLM 모델 API 키 필요"
+   "auth_note": "취약점 분석 실행에 LLM 모델 API 키 필요",
+   "why_hot": "소스 코드를 분석해 공격 경로를 찾고 실제 공격으로 취약점을 증명하는 AI 펜테스터 — DevSecOps·CI/CD 수요를 타고 상승.",
+   "caveat": "실제 공격 트래픽을 쏘므로 본인 소유·허가받은 대상에만 사용하고, 실행에 LLM API 키와 격리 환경이 필요하다.",
+   "difficulty": "어려움",
+   "alt": "BitterSecurity/Decepticon, BaaRai/ARTEX"
   },
   "Leonxlnx/cinetic": {
    "desc_hash": "d595b1abf864",
@@ -100,7 +140,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "코딩 에이전트가 지휘해 코드로 만드는 시네마틱 런치 필름·모션 디자인 — Remotion 기반이라 재현이 쉽다.",
+   "caveat": "에이전트 로그인 필요, 최종 렌더 품질은 연출 프롬프트와 소스 자산에 크게 좌우된다.",
+   "difficulty": "보통",
+   "alt": "heygen-com/hyperframes, shinyobjectz/raea"
   },
   "Leonxlnx/taste-skill": {
    "desc_hash": "aff7b3ac9496",
@@ -109,7 +153,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex·Cursor 로그인 필요"
+   "auth_note": "Claude Code·Codex·Cursor 로그인 필요",
+   "why_hot": "평범한 AI 페이지 대신 아트 디렉션·레퍼런스·브라우저 검증으로 센스를 입히는 스킬 — 'AI 슬롭' 반감을 공략.",
+   "caveat": "에이전트 로그인이 필요하고 '센스'는 주관적이라 결과 검수는 사람 몫이다.",
+   "difficulty": "쉬움",
+   "alt": "nextlevelbuilder/ui-ux-pro-max-skill"
   },
   "MengTo/Skills": {
    "desc_hash": "9ad646e87eb9",
@@ -118,7 +166,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Codex·Claude·Cursor 등 에이전트 계정 필요(무료 등급 포함)"
+   "auth_note": "Codex·Claude·Cursor 등 에이전트 계정 필요(무료 등급 포함)",
+   "why_hot": "디자이너·빌더를 위한 Codex·Claude·Cursor용 에이전트 스킬 — DesignCode의 실전 강의가 배경.",
+   "caveat": "디자인 교육 콘텐츠와 연계돼 있어 코드 품질은 모델·스택에 따라 편차가 있다.",
+   "difficulty": "쉬움",
+   "alt": "addyosmani/agent-skills"
   },
   "NousResearch/hermes-agent": {
    "desc_hash": "198a4e0aceec",
@@ -127,7 +179,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "오픈소스 — 무료",
-   "auth_note": "LLM 모델 API 키 필요"
+   "auth_note": "LLM 모델 API 키 필요",
+   "why_hot": "함께 성장하는 AI 에이전트 Hermes — Nous Research의 오픈 에이전트로 주목.",
+   "caveat": "LLM 모델 API 키가 필요하고, 라이선스가 표준 SPDX로 잡히지 않아(커스텀) 사용 전 확인이 필요하다.",
+   "difficulty": "보통",
+   "alt": "openclaw/openclaw"
   },
   "OpenBMB/MiniCPM-o": {
    "desc_hash": "abf28b946830",
@@ -136,7 +192,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "Apache-2.0 오픈소스 · 모델 가중치 무료",
-   "auth_note": "로컬·자체 서버 실행 — 계정·키 불필요"
+   "auth_note": "로컬·자체 서버 실행 — 계정·키 불필요",
+   "why_hot": "보고·듣고·말하면서 생각하고 행동하는 멀티모달 모델 — 비교적 작은 크기로 음성·영상 인터랙션을 노려 재조명.",
+   "caveat": "로컬 실행에 GPU 메모리가 필요하고, 실사용 품질·언어 지원은 모델 카드에서 확인해야 한다.",
+   "difficulty": "어려움",
+   "alt": "Qwen2.5-Omni, InternVL"
   },
   "Panniantong/Agent-Reach": {
    "desc_hash": "8b4bb2ab08c4",
@@ -145,7 +205,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "설치만 하면 사용 — API 키 불필요"
+   "auth_note": "설치만 하면 사용 — API 키 불필요",
+   "why_hot": "X·레딧·유튜브·GitHub·Bilibili까지 AI 에이전트가 읽고 검색하게 하는 CLI — 'API 요금 0원' 강조가 확산.",
+   "caveat": "비공식 경로에 의존하는 부분은 플랫폼 구조가 바뀌면 깨질 수 있어 약관·차단 여부 확인이 필요하다.",
+   "difficulty": "보통",
+   "alt": "firecrawl/firecrawl"
   },
   "Shubhamsaboo/awesome-llm-apps": {
    "desc_hash": "7666cd17ce29",
@@ -154,7 +218,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "예제 앱 실행에 LLM API 키 필요"
+   "auth_note": "예제 앱 실행에 LLM API 키 필요",
+   "why_hot": "무료·오픈소스 AI 에이전트·스킬·RAG 앱 100선 — 예제 중심이라 따라 하기 좋다.",
+   "caveat": "예제 앱 실행에 LLM API 키가 필요하고, 앱별 유지보수 상태는 확인해야 한다.",
+   "difficulty": "보통",
+   "alt": "n8n-io/n8n, langbot-app/LangBot"
   },
   "TheAlgorithms/Python": {
    "desc_hash": "06ca75cc990e",
@@ -163,7 +231,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "로컬 실행 — 계정·키 불필요"
+   "auth_note": "로컬 실행 — 계정·키 불필요",
+   "why_hot": "파이썬으로 구현한 모든 알고리즘 모음 — 학습·면접 대비용으로 상시 인기.",
+   "caveat": "교육 목적 코드라 프로덕션 라이브러리로 쓰기엔 부족하다.",
+   "difficulty": "쉬움",
+   "alt": "jwasham/coding-interview-university"
   },
   "Thysrael/Horizon": {
    "desc_hash": "b2dad401ee45",
@@ -172,7 +244,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "뉴스 요약에 LLM API 키 필요"
+   "auth_note": "뉴스 요약에 LLM API 키 필요",
+   "why_hot": "노이즈는 줄이고 신호만 골라 주는 개인용 AI 뉴스 레이더 — 피드 수집부터 메신저(Feishu)·MCP 연동까지.",
+   "caveat": "뉴스 요약에 LLM API 키가 필요 — 무료 한도와 요약 오류(환각) 확인이 필요하다.",
+   "difficulty": "보통",
+   "alt": "n8n-io/n8n 으로 RSS→LLM 요약 파이프라인 직접 구성"
   },
   "VoltAgent/awesome-design-md": {
    "desc_hash": "18145aab765a",
@@ -181,7 +257,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 무료",
-   "auth_note": "DESIGN.md 파일을 복사해 쓰는 방식 — 키 불필요"
+   "auth_note": "DESIGN.md 파일을 복사해 쓰는 방식 — 키 불필요",
+   "why_hot": "유명 브랜드 디자인 시스템을 DESIGN.md로 정리한 모음 — 코딩 에이전트에 넣으면 브랜드 맞춤 UI가 나온다.",
+   "caveat": "브랜드 디자인 분석 문서는 참고용 — 상표·브랜드 가이드라인을 침해하지 않게 써야 한다.",
+   "difficulty": "쉬움",
+   "alt": "nextlevelbuilder/ui-ux-pro-max-skill"
   },
   "Wan-Video/Wan2.2": {
    "desc_hash": "21750ab74112",
@@ -190,7 +270,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "Apache-2.0 오픈소스 · 모델 가중치 무료",
-   "auth_note": "로컬·자체 GPU 실행 — 계정·키 불필요"
+   "auth_note": "로컬·자체 GPU 실행 — 계정·키 불필요",
+   "why_hot": "오픈소스 대규모 영상 생성 모델 Wan 2.2 — 무료 가중치로 영상 생성을 시도할 수 있다.",
+   "caveat": "마지막 푸시가 2026-09로 이후 새 커밋이 없고(2027-01 기준), 고사양 GPU가 필요하다.",
+   "difficulty": "어려움",
+   "alt": "HunyuanVideo, Mochi"
   },
   "addyosmani/agent-skills": {
    "desc_hash": "c79b06a14a52",
@@ -199,7 +283,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex·Cursor 로그인 필요"
+   "auth_note": "Claude Code·Codex·Cursor 로그인 필요",
+   "why_hot": "애디 오스마니가 만든 프로덕션급 AI 코딩 에이전트 엔지니어링 스킬.",
+   "caveat": "에이전트 로그인이 필요하고, 스킬이 전제하는 스택·컨벤션을 확인해야 한다.",
+   "difficulty": "쉬움",
+   "alt": "obra/superpowers"
   },
   "affaan-m/ECC": {
    "desc_hash": "d66bfb7fddfa",
@@ -208,7 +296,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex·Cursor 로그인 필요"
+   "auth_note": "Claude Code·Codex·Cursor 로그인 필요",
+   "why_hot": "Claude Code·Codex·Cursor용 에이전트 하네스 성능 최적화 시스템 — 스킬·기억·보안을 한 묶음으로 제공.",
+   "caveat": "설정이 복잡하고 에이전트 버전 업데이트에 따라 호환성이 변동돼 기능별 모듈 선택이 필요하다.",
+   "difficulty": "보통",
+   "alt": "obra/superpowers, shanraisshan/claude-code-best-practice"
   },
   "anhao/ai-pose-gallery-zh": {
    "desc_hash": "2660424f2c19",
@@ -217,7 +309,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "로컬 ComfyUI는 불필요 · 이미지 생성 모델 키는 선택"
+   "auth_note": "로컬 ComfyUI는 불필요 · 이미지 생성 모델 키는 선택",
+   "why_hot": "캐릭터 시트·포즈·의상 참고 자료 1,000종을 모은 갤러리 — AI 캐릭터 일관성 수요를 타고 상승.",
+   "caveat": "자료 설명이 중국어 중심 — 상업적으로 쓰기 전 원작 권리와 라이선스를 확인해야 한다.",
+   "difficulty": "보통",
+   "alt": "ComfyUI 레퍼런스 워크플로 + LoRA 학습(kohya_ss)"
   },
   "anomalyco/opencode": {
    "desc_hash": "31c246287242",
@@ -226,7 +322,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "모델 제공사 API 키·계정 필요"
+   "auth_note": "모델 제공사 API 키·계정 필요",
+   "why_hot": "오픈소스 코딩 에이전트 OpenCode — 모델 제공사를 자유롭게 고를 수 있다.",
+   "caveat": "모델 제공사 API 키·계정이 필요하고, 비용은 모델 사용량에 비례한다.",
+   "difficulty": "보통",
+   "alt": "Claude Code·Codex(상용), deepseek-ai/deepseek-harness"
   },
   "anthropics/skills": {
    "desc_hash": "7a0cd29d2890",
@@ -235,7 +335,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "공개 저장소 — 무료",
-   "auth_note": "Claude 계정·Claude Code 로그인 필요"
+   "auth_note": "Claude 계정·Claude Code 로그인 필요",
+   "why_hot": "앤트로픽의 에이전트 스킬 공식 공개 저장소 — Claude 스킬 생태계의 기준점.",
+   "caveat": "저장소 라이선스 표기가 없어 스킬별 이용 조건을 확인해야 하고 Claude 로그인이 필요하다.",
+   "difficulty": "쉬움",
+   "alt": "google-gemini/gemini-skills, openai/plugins"
   },
   "awesome-selfhosted/awesome-selfhosted": {
    "desc_hash": "cef7943a7fbb",
@@ -244,7 +348,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "무료 공개 목록",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "내 서버에 직접 호스팅할 수 있는 무료 네트워크 서비스·웹 앱 목록 — 셀프호스팅 입문 지도.",
+   "caveat": "목록에 유지보수가 멈춘 프로젝트도 섞여 있어 배포 전 최근 커밋을 확인해야 한다.",
+   "difficulty": "쉬움",
+   "alt": "public-apis/public-apis"
   },
   "bytedance/deer-flow": {
    "desc_hash": "50bd347fe66f",
@@ -253,7 +361,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "실행에 LLM 모델 API 키 필요"
+   "auth_note": "실행에 LLM 모델 API 키 필요",
+   "why_hot": "리서치·코딩·제작까지 수 분~수 시간 걸리는 작업을 맡아 하는 슈퍼에이전트 하네스 — 바이트댄스 오픈소스로 주목.",
+   "caveat": "실행에 LLM API 키가 필요하고, 긴 작업은 토큰 비용이 빠르게 늘 수 있다.",
+   "difficulty": "어려움",
+   "alt": "OpenHands, deepseek-ai/deepseek-harness"
   },
   "ccch1mneyyy/dsh-Go": {
    "desc_hash": "958bbd3f78ef",
@@ -262,7 +374,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "AGPL-3.0 오픈소스 — 무료",
-   "auth_note": "로컬 모델은 불필요 · DeepSeek 등 모델 API 키는 선택"
+   "auth_note": "로컬 모델은 불필요 · DeepSeek 등 모델 API 키는 선택",
+   "why_hot": "DeepSeek·Claude Code·Codex를 휴대폰에서 돌리거나 PC를 원격 조종하는 앱 — '에이전트를 주머니에' 컨셉이 확산.",
+   "caveat": "AGPL-3.0이라 파생 서비스 공개 의무에 주의해야 하고, 모델 API 키는 별도로 준비해야 한다.",
+   "difficulty": "보통",
+   "alt": "pingdotgg/t3code, stablyai/orca"
   },
   "codecrafters-io/build-your-own-x": {
    "desc_hash": "71ff5ffe8cb1",
@@ -271,7 +387,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "무료 공개 학습 자료",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "좋아하는 기술을 밑바닥부터 재구현하는 튜토리얼 목록 — 학습용 누적 스타 상위권 스테디셀러.",
+   "caveat": "링크 모음이라 낡은 링크·오래된 튜토리얼이 섞여 있다.",
+   "difficulty": "쉬움",
+   "alt": "practical-tutorials/project-based-learning"
   },
   "cursor/plugins": {
    "desc_hash": "695dbcaf9d5c",
@@ -280,7 +400,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "플러그인 공개 — 무료",
-   "auth_note": "Cursor 계정 로그인 필요"
+   "auth_note": "Cursor 계정 로그인 필요",
+   "why_hot": "Cursor 플러그인 규격과 공식 플러그인 — Cursor 생태계 확장의 기준점.",
+   "caveat": "라이선스 표기가 없어 사용 전 확인이 필요하고, Cursor 계정 로그인이 필수다.",
+   "difficulty": "쉬움",
+   "alt": "openai/plugins"
   },
   "deepseek-ai/deepseek-harness": {
    "desc_hash": "1fe01d789143",
@@ -289,7 +413,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "딥시크 등 모델 API 키 필요"
+   "auth_note": "딥시크 등 모델 API 키 필요",
+   "why_hot": "딥시크의 에이전트 하네스 — '모든 것이 플러그인' 구조로 생태계를 노린다.",
+   "caveat": "딥시크 등 모델 API 키가 필요하고, 저장소 문서·성숙도를 직접 확인해야 한다.",
+   "difficulty": "보통",
+   "alt": "ccch1mneyyy/dsh-Go (dsh 생태계)"
   },
   "donnemartin/system-design-primer": {
    "desc_hash": "e56248a65d64",
@@ -298,7 +426,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "무료 공개 학습 자료",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "대규모 시스템 설계와 시스템 디자인 인터뷰를 준비하는 학습서 — Anki 카드 포함.",
+   "caveat": "2017년에 시작한 자료라 최신 클라우드 서비스 내용은 일부 보완해서 봐야 한다.",
+   "difficulty": "쉬움",
+   "alt": "nilbuild/developer-roadmap"
   },
   "farion1231/cc-switch": {
    "desc_hash": "e518d704da85",
@@ -307,7 +439,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "앱 자체는 불필요 · 전환할 에이전트 계정(Claude Code 등)은 필요"
+   "auth_note": "앱 자체는 불필요 · 전환할 에이전트 계정(Claude Code 등)은 필요",
+   "why_hot": "Claude Code·Codex·OpenCode·DeepSeek Harness를 한곳에서 관리·전환하는 데스크톱 도구.",
+   "caveat": "계정 설정 파일을 다루므로 공식 사이트(ccswitch.io) 등 신뢰하는 경로에서만 내려받아야 한다.",
+   "difficulty": "쉬움",
+   "alt": "설정 파일 직접 편집"
   },
   "firecrawl/firecrawl": {
    "desc_hash": "3aeac9bf692d",
@@ -316,7 +452,11 @@
    "pricing": "부분 유료",
    "auth": "선택",
    "pricing_note": "셀프 호스팅 무료 · 클라우드 API는 유료 크레딧",
-   "auth_note": "클라우드 API는 키 필요 · 셀프 호스팅은 불필요"
+   "auth_note": "클라우드 API는 키 필요 · 셀프 호스팅은 불필요",
+   "why_hot": "AI 에이전트가 웹을 읽고 검색하게 해 주는 크롤링·스크래핑 인프라 — 에이전트 열풍 속 대형 채택.",
+   "caveat": "클라우드 API는 유료 크레딧을 쓰므로 대량 크롤링 전 요금·약관 확인이 필요하다(셀프 호스팅은 무료).",
+   "difficulty": "보통",
+   "alt": "Jina Reader, Crawl4AI"
   },
   "freeCodeCamp/freeCodeCamp": {
    "desc_hash": "291b033a1f9a",
@@ -325,7 +465,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "BSD-3-Clause · 커리큘럼 무료",
-   "auth_note": "학습은 불필요 · 인증 취득 시 무료 계정 로그인"
+   "auth_note": "학습은 불필요 · 인증 취득 시 무료 계정 로그인",
+   "why_hot": "무료로 수학·프로그래밍·전산학을 배우는 오픈소스 커리큘럼과 코드베이스 — 대규모 학습 플랫폼.",
+   "caveat": "인증 취득에는 무료 계정이 필요하고, 최신 커리큘럼은 사이트 기준으로 봐야 한다.",
+   "difficulty": "쉬움",
+   "alt": "codecrafters-io/build-your-own-x"
   },
   "garrytan/gstack": {
    "desc_hash": "8eaef89d738e",
@@ -334,7 +478,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "에이전트가 쓴 코드를 믿고 배포하게 해 주는 리뷰·QA·위험 명령 가드·PR 증거 키트.",
+   "caveat": "에이전트 로그인이 필요하고, 가드가 모든 위험 명령을 막아 주지는 않으므로 백업·권한 설정이 따로 필요하다.",
+   "difficulty": "보통",
+   "alt": "obra/superpowers, affaan-m/ECC"
   },
   "google-gemini/demolab": {
    "desc_hash": "fab723618bcb",
@@ -343,7 +491,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "제미나이 API 키 필요"
+   "auth_note": "제미나이 API 키 필요",
+   "why_hot": "제미나이 모델 데모를 만들고 재현하는 스킬·프롬프트·스크립트를 구글(제미나이 팀)이 공개.",
+   "caveat": "최신 제미나이 모델 데모 전제 — API 키·쿼터가 필요하다.",
+   "difficulty": "보통",
+   "alt": "google-gemini/gemini-skills"
   },
   "google-gemini/gemini-skills": {
    "desc_hash": "7a6b989146c7",
@@ -352,7 +504,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "제미나이 API 키 필요"
+   "auth_note": "제미나이 API 키 필요",
+   "why_hot": "제미나이 API·SDK·모델 활용을 위한 공식 스킬 모음 — 구글 공식이라는 신뢰가 강점.",
+   "caveat": "제미나이 API 키가 필요하고, 스킬이 공개 모델 버전을 기준으로 쓰였다.",
+   "difficulty": "쉬움",
+   "alt": "anthropics/skills"
   },
   "google/or-tools": {
    "desc_hash": "5781d57701ee",
@@ -361,7 +517,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "라이브러리 설치만으로 사용 — 계정·키 불필요"
+   "auth_note": "라이브러리 설치만으로 사용 — 계정·키 불필요",
+   "why_hot": "구글이 공개한 조합 최적화·운영 연구(OR) 라이브러리 — 스케줄링·경로·자원 배분 문제의 표준 해법.",
+   "caveat": "학습 곡선이 가파르고, 큰 문제는 솔버별 성능 튜닝과 모델링이 필요하다.",
+   "difficulty": "보통",
+   "alt": "PuLP, Gurobi(상용)"
   },
   "hatchet-dev/hatchet": {
    "desc_hash": "ba1705569f76",
@@ -370,7 +530,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "MIT 오픈소스 — 셀프 호스팅 무료(클라우드는 유료)",
-   "auth_note": "셀프 호스팅 불필요 · Hatchet Cloud는 로그인 필요"
+   "auth_note": "셀프 호스팅 불필요 · Hatchet Cloud는 로그인 필요",
+   "why_hot": "백그라운드 작업·AI 에이전트·내구성 있는 워크플로를 돌리는 오케스트레이션 엔진 — 에이전트 실행 인프라 수요.",
+   "caveat": "셀프 호스팅은 DB·워커 등 운영 지식이 필요하고, 관리형 클라우드는 유료다.",
+   "difficulty": "어려움",
+   "alt": "Temporal, Inngest (워크플로 엔진)"
   },
   "heygen-com/hyperframes": {
    "desc_hash": "bb2f44051e63",
@@ -379,7 +543,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "로컬 렌더링 불필요 · 에이전트·클라우드 사용 시 계정 필요"
+   "auth_note": "로컬 렌더링 불필요 · 에이전트·클라우드 사용 시 계정 필요",
+   "why_hot": "HTML을 쓰면 MP4로 렌더되는 오픈소스 AI 영상 편집기 — HeyGen 제작, Claude Code·Codex 연동.",
+   "caveat": "에이전트·클라우드 스튜디오 사용 시 계정이 필요하고, 로컬 렌더는 ffmpeg·브라우저 환경을 확인해야 한다.",
+   "difficulty": "보통",
+   "alt": "Leonxlnx/cinetic, shinyobjectz/raea"
   },
   "jesdga95/basalt": {
    "desc_hash": "fad27d725264",
@@ -388,7 +556,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "로컬 GPU 추론 — 계정·키 불필요"
+   "auth_note": "로컬 GPU 추론 — 계정·키 불필요",
+   "why_hot": "엔비디아 Blackwell GPU에 최적화된 로컬 LLM 추론 엔진 — 새 GPU 세대 전용 최적화라는 점이 눈길.",
+   "caveat": "Blackwell 전용이라 RTX 50·B100 등 새 GPU가 없으면 성능 이점이 없다.",
+   "difficulty": "어려움",
+   "alt": "llama.cpp, vLLM"
   },
   "jwasham/coding-interview-university": {
    "desc_hash": "15e1a1b52397",
@@ -397,7 +569,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "CC-BY-SA 공개 학습 계획 — 무료",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "소프트웨어 엔지니어가 되기 위한 컴퓨터과학 학습 계획 전체 — 인터뷰 준비 대표 자료.",
+   "caveat": "분량이 방대해 계획을 그대로 따르기보다 내게 필요한 부분을 선별해야 한다.",
+   "difficulty": "쉬움",
+   "alt": "TheAlgorithms/Python"
   },
   "kalil0321/reverse-api-engineer": {
    "desc_hash": "90775160ac6c",
@@ -406,7 +582,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "아무 웹사이트나 타입 있는 API 클라이언트로 바꿔 주는 역공학 도구 — Claude Code·Codex·Cursor·OpenCode 연동.",
+   "caveat": "대상 사이트의 약관·robots·저작권을 침해할 수 있어 허가된 사이트에만 사용해야 한다.",
+   "difficulty": "보통",
+   "alt": "morluto/rea"
   },
   "langbot-app/LangBot": {
    "desc_hash": "9aa3ef77bdef",
@@ -415,7 +595,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "LLM·메신저 봇 토큰(API 키) 필요"
+   "auth_note": "LLM·메신저 봇 토큰(API 키) 필요",
+   "why_hot": "디스코드·슬랙·텔레그램 등 채팅방에서 일하는 AI 에이전트 봇 플랫폼 — 메신저 지원 폭이 넓다.",
+   "caveat": "LLM·메신저 봇 토큰이 필요하고, 24시간 운영 시 비용·권한 관리가 필요하다.",
+   "difficulty": "보통",
+   "alt": "openclaw/openclaw, Dify"
   },
   "mattpocock/skills": {
    "desc_hash": "678bb0dc68b5",
@@ -424,7 +608,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "스킬 파일을 복사해 붙이는 방식 — 이 저장소 자체는 계정·키 불필요"
+   "auth_note": "스킬 파일을 복사해 붙이는 방식 — 이 저장소 자체는 계정·키 불필요",
+   "why_hot": "타입스크립트 교육자 Matt Pocock이 자신의 .agents 폴더에서 실제로 쓰는 스킬을 그대로 공개해 실전파에 인기.",
+   "caveat": "개인 작업 흐름 기준으로 묶은 모음 — 내 스택·에이전트에 맞는 스킬만 골라 적용해야 한다.",
+   "difficulty": "쉬움",
+   "alt": "obra/superpowers, addyosmani/agent-skills"
   },
   "mksglu/context-mode": {
    "desc_hash": "5215fcafe556",
@@ -433,7 +621,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "무료 로컬 플러그인 — 텔레메트리 없음",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "도구 출력이 코딩 에이전트 컨텍스트를 잡아먹지 않게 SQLite FTS5 검색으로 압축 — 컨텍스트 절약 수요.",
+   "caveat": "커스텀 라이선스 — 사용 전 원문 확인이 필요하고, 에이전트 버전별 플러그인 호환성을 봐야 한다.",
+   "difficulty": "보통",
+   "alt": "직접 리다이렉트+요약 스크립트로 대체"
   },
   "morluto/rea": {
    "desc_hash": "766dc739be46",
@@ -442,7 +634,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "CLI 단독 사용 가능 · 에이전트와 함께 쓸 때 로그인 필요"
+   "auth_note": "CLI 단독 사용 가능 · 에이전트와 함께 쓸 때 로그인 필요",
+   "why_hot": "앱 동작부터 네이티브 바이너리까지 리버스 엔지니어링하는 도구 모음 — 에이전트 스킬·AI 연동을 강조.",
+   "caveat": "불법 크랙·우회에 쓰면 책임 문제가 생기므로 정당한 분석(악성코드·상호운용) 용도로만 써야 한다.",
+   "difficulty": "어려움",
+   "alt": "Ghidra, radare2 (RE 도구)"
   },
   "multica-ai/andrej-karpathy-skills": {
    "desc_hash": "187308e6999f",
@@ -451,7 +647,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "무료 공개 파일(CLAUDE.md)",
-   "auth_note": "Claude Code 로그인 필요"
+   "auth_note": "Claude Code 로그인 필요",
+   "why_hot": "안드레이 카파시의 LLM 코딩 함정 관찰을 CLAUDE.md 한 파일로 정리 — 작은 파일이 큰 반향.",
+   "caveat": "파일 하나짜리 스킬이고 라이선스 표기가 없으며 2026-04 이후 업데이트가 없다.",
+   "difficulty": "쉬움",
+   "alt": "shanraisshan/claude-code-best-practice"
   },
   "n8n-io/n8n": {
    "desc_hash": "7b9108075f80",
@@ -460,7 +660,11 @@
    "pricing": "부분 유료",
    "auth": "선택",
    "pricing_note": "셀프 호스팅 무료 · 클라우드는 유료 플랜",
-   "auth_note": "셀프 호스팅 불필요 · 클라우드·외부 연동은 계정·키 선택"
+   "auth_note": "셀프 호스팅 불필요 · 클라우드·외부 연동은 계정·키 선택",
+   "why_hot": "네이티브 AI 기능을 갖춘 워크플로 자동화 플랫폼 — 400+ 연동, 셀프 호스팅 무료.",
+   "caveat": "fair-code 라이선스라 상업 재판매에 제한이 있고, 클라우드는 유료 플랜이다.",
+   "difficulty": "보통",
+   "alt": "Zapier·Make(상용), hatchet-dev/hatchet"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
    "desc_hash": "ff16416607cc",
@@ -469,7 +673,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "여러 플랫폼의 프로 UI/UX 설계를 도와주는 디자인 인텔리전스 스킬 — 'AI가 만든 똑같은 UI' 탈출 수요.",
+   "caveat": "스킬은 제안일 뿐 — 최종 디자인 QA·접근성 검증은 사람이 해야 하고 에이전트 로그인이 필요하다.",
+   "difficulty": "쉬움",
+   "alt": "Leonxlnx/taste-skill, VoltAgent/awesome-design-md"
   },
   "nilbuild/developer-roadmap": {
    "desc_hash": "9b458d5f3abc",
@@ -478,7 +686,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "무료 공개 학습 로드맵",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "개발자 커리어 성장을 돕는 인터랙티브 로드맵(roadmap.sh) — 직군별 가이드가 촘촘하다.",
+   "caveat": "커스텀 라이선스로 잡혀 있어 사이트 콘텐츠의 재배포 조건 확인이 필요하다.",
+   "difficulty": "쉬움",
+   "alt": "jwasham/coding-interview-university"
   },
   "obra/superpowers": {
    "desc_hash": "178ca8e4047c",
@@ -487,7 +699,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작",
+   "why_hot": "실제로 통하는 에이전틱 스킬 프레임워크이자 소프트웨어 개발 방법론 — 서브에이전트 주도 개발을 제시.",
+   "caveat": "Claude Code 등 에이전트 로그인이 필요하고, 방법론을 내 팀 프로세스에 맞게 조정해야 한다.",
+   "difficulty": "보통",
+   "alt": "affaan-m/ECC, addyosmani/agent-skills"
   },
   "openai/plugins": {
    "desc_hash": "e287152cdd0a",
@@ -496,7 +712,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "플러그인 공개 — 무료",
-   "auth_note": "사용에 OpenAI 계정·API 키 필요"
+   "auth_note": "사용에 OpenAI 계정·API 키 필요",
+   "why_hot": "OpenAI 플러그인 공식 모음 — 플러그인 생태계 규격을 공개하며 주목.",
+   "caveat": "라이선스 표기가 없는 저장소 — 코드를 실제로 쓰기 전 이용 조건 확인이 필요하다.",
+   "difficulty": "쉬움",
+   "alt": "cursor/plugins"
   },
   "openclaw/openclaw": {
    "desc_hash": "ab4f1755c7d2",
@@ -505,7 +725,11 @@
    "pricing": "무료",
    "auth": "API 키 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "AI 모델 연동에 API 키 필요"
+   "auth_note": "AI 모델 연동에 API 키 필요",
+   "why_hot": "'어떤 OS·플랫폼에서도 실제로 일을 해내는 AI 에이전트' — 데이터를 내 손에 두는 개인 비서 컨셉.",
+   "caveat": "AI 모델 API 키가 필요하고 로컬 파일·브라우저 접근 권한을 주므로 샌드박스·권한 설정을 확인해야 한다.",
+   "difficulty": "보통",
+   "alt": "NousResearch/hermes-agent, langbot-app/LangBot"
   },
   "opendatalab/MinerU": {
    "desc_hash": "dc2bbb6266c7",
@@ -514,7 +738,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "오픈소스 — 로컬 문서 변환 무료",
-   "auth_note": "로컬 실행 — 계정·API 키 불필요"
+   "auth_note": "로컬 실행 — 계정·API 키 불필요",
+   "why_hot": "PDF·오피스 문서를 LLM이 읽기 좋은 마크다운·JSON으로 뽑아 주는 파서 — RAG·에이전트 문서 처리의 단골.",
+   "caveat": "표준 SPDX가 아닌 커스텀 라이선스로 잡혀 있어 상업 이용 전 원문 확인이 필요하다.",
+   "difficulty": "보통",
+   "alt": "docling, marker (PDF 파서)"
   },
   "paperclipai/paperclip": {
    "desc_hash": "8fdddaebdc75",
@@ -523,7 +751,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "셀프 호스팅 불필요 · 연동할 에이전트·모델 키 선택"
+   "auth_note": "셀프 호스팅 불필요 · 연동할 에이전트·모델 키 선택",
+   "why_hot": "직장에서 에이전트를 관리·거버넌스하는 오픈소스 앱 — '에이전트를 조직에 들이는' 수요를 겨냥.",
+   "caveat": "셀프 호스팅·에이전트 연동 설정이 필요하고, 조직 계정·권한 설계를 확인해야 한다.",
+   "difficulty": "보통",
+   "alt": "stablyai/orca, pingdotgg/t3code"
   },
   "physicsdolphin/nv-uefi-unlocker": {
    "desc_hash": "fbde7384f782",
@@ -532,7 +764,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "GPL-2.0 오픈소스 — 무료",
-   "auth_note": "로컬 펌웨어 도구 — 계정·키 불필요"
+   "auth_note": "로컬 펌웨어 도구 — 계정·키 불필요",
+   "why_hot": "UEFI 단계에서 엔비디아 GPU 성능 제한(전력·GPC/TPC)을 푸는 언락 도구 — RTX 20~40 시리즈 성능 복원 욕구.",
+   "caveat": "펌웨어에 직접 개입하는 도구라 벽돌·보증 상실 위험 — 지원 모델과 복구 절차를 확인한 뒤에만.",
+   "difficulty": "어려움",
+   "alt": "소프트웨어 측 부분 대안: nvidia-smi·MSI Afterburner 전력 제한"
   },
   "pingdotgg/t3code": {
    "desc_hash": "3f7484b15223",
@@ -541,7 +777,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex 계정 로그인 필요"
+   "auth_note": "Claude Code·Codex 계정 로그인 필요",
+   "why_hot": "어느 컴퓨터·휴대폰에서든 Claude Code·Codex를 조종하는 에이전트 컨트롤 앱 — 원격 조종 수요.",
+   "caveat": "계정 로그인이 필요하고, 원격 실행 권한·기기 보안 설정을 확인해야 한다.",
+   "difficulty": "보통",
+   "alt": "stablyai/orca, ccch1mneyyy/dsh-Go"
   },
   "practical-tutorials/project-based-learning": {
    "desc_hash": "b6e42559b662",
@@ -550,7 +790,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 공개 목록 — 무료",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "프로젝트를 직접 만들며 배우는 튜토리얼 큐레이션 — 언어별 실습 프로젝트가 정리돼 있다.",
+   "caveat": "링크 모음이라 튜토리얼 난이도·언어별 편차가 있고 오래된 링크도 있다.",
+   "difficulty": "쉬움",
+   "alt": "codecrafters-io/build-your-own-x"
   },
   "public-apis/public-apis": {
    "desc_hash": "442439aca4c2",
@@ -559,7 +803,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 공개 목록 — 무료",
-   "auth_note": "목록 읽기는 불필요 — 각 API 키는 서비스별 별도"
+   "auth_note": "목록 읽기는 불필요 — 각 API 키는 서비스별 별도",
+   "why_hot": "무료로 쓸 수 있는 공개 API 목록 — 사이드 프로젝트·데이터 수집의 단골 출발점.",
+   "caveat": "목록 안 일부 API는 폐지·유료 전환됐을 수 있어 각 서비스의 약관·한도를 확인해야 한다.",
+   "difficulty": "쉬움",
+   "alt": "awesome-selfhosted/awesome-selfhosted"
   },
   "react/react": {
    "desc_hash": "7cd89f0334f3",
@@ -568,7 +816,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "설치 즉시 사용 — 계정·키 불필요"
+   "auth_note": "설치 즉시 사용 — 계정·키 불필요",
+   "why_hot": "웹과 네이티브 UI를 만드는 리액트 라이브러리 — 변함없는 프론트엔드 표준.",
+   "caveat": "프로젝트를 시작할 때는 Next.js·Vite 등 메타프레임워크 선택이 함께 필요하다.",
+   "difficulty": "보통",
+   "alt": "Vue, Svelte"
   },
   "sergebulaev/linkedin-skills": {
    "desc_hash": "fa90c9cf4934",
@@ -577,7 +829,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "LinkedIn 계정과 Claude Code 로그인 필요"
+   "auth_note": "LinkedIn 계정과 Claude Code 로그인 필요",
+   "why_hot": "LinkedIn 글쓰기·댓글·피드 분석·발행 주기를 에이전트 스킬 12종으로 묶어 커리어 브랜딩 수요를 공략.",
+   "caveat": "LinkedIn 계정과 Claude Code 로그인이 필요하고, 자동 게시는 플랫폼 정책 위반이 될 수 있다.",
+   "difficulty": "쉬움",
+   "alt": "직접 프롬프트로 대체 가능"
   },
   "shanraisshan/claude-code-best-practice": {
    "desc_hash": "b0943e183863",
@@ -586,7 +842,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code 로그인 필요"
+   "auth_note": "Claude Code 로그인 필요",
+   "why_hot": "바이브 코딩에서 에이전틱 엔지니어링으로 가는 Claude Code 실전 모음 — 실무 팁이 촘촘하다.",
+   "caveat": "개인이 정리한 베스트프랙티스 — 공식 문서와 Claude Code 버전 차이를 확인해야 한다.",
+   "difficulty": "쉬움",
+   "alt": "obra/superpowers, affaan-m/ECC"
   },
   "shinyobjectz/raea": {
    "desc_hash": "b1f6d72bd875",
@@ -595,7 +855,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "오픈소스 — 내 GPU 로컬 렌더링 무료",
-   "auth_note": "에이전트 지시 시 로그인 필요 · 직접 스크립트로 쓰면 불필요"
+   "auth_note": "에이전트 지시 시 로그인 필요 · 직접 스크립트로 쓰면 불필요",
+   "why_hot": "말로 시키면 영상·모션 그래픽·3D·게임을 내 GPU로 렌더하는 엔진 — 2026년 10월 공개된 신작이 빠르게 상승.",
+   "caveat": "2026년 10월 공개된 신생 프로젝트에 커스텀 라이선스 — 프로덕션 도입 전 라이선스 원문과 안정성 확인 필요.",
+   "difficulty": "어려움",
+   "alt": "heygen-com/hyperframes, Leonxlnx/cinetic"
   },
   "sickn33/agentic-awesome-skills": {
    "desc_hash": "ddb1f045faf2",
@@ -604,7 +868,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "Claude Code·Codex·Cursor·Gemini CLI 로그인 필요"
+   "auth_note": "Claude Code·Codex·Cursor·Gemini CLI 로그인 필요",
+   "why_hot": "Claude Code·Codex·Cursor·Gemini CLI용 재사용 스킬 4,000여 종 — 규모 하나로 화제.",
+   "caveat": "스킬 수가 많은 만큼 품질·보안 편차가 커서 설치 전 내용 검토가 필요하다.",
+   "difficulty": "쉬움",
+   "alt": "wondelai/skills, anthropics/skills"
   },
   "sindresorhus/awesome": {
    "desc_hash": "8c7b72a61d95",
@@ -613,7 +881,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "CC0 공개 목록 — 무료",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "awesome list의 원조 격 — 온갖 주제의 목록을 모은 '목록의 목록'.",
+   "caveat": "저장소에 PR 일시 중지 안내가 있고, 주제별 목록의 품질·최신성은 제각각이다.",
+   "difficulty": "쉬움",
+   "alt": "vinta/awesome-python"
   },
   "soxoj/maigret": {
    "desc_hash": "cf1ed12972b8",
@@ -622,7 +894,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "공개 페이지만 조회 — 계정·키 불필요"
+   "auth_note": "공개 페이지만 조회 — 계정·키 불필요",
+   "why_hot": "아이디 하나로 3만 개 사이트의 계정 존재를 확인하는 OSINT 도구 — 수사·보안·팩트체크 실무에서 꾸준히 회자.",
+   "caveat": "공개 페이지만 조회하지만 타인 추적에 쓰면 법적·윤리적 문제가 되므로 용도를 제한해야 한다.",
+   "difficulty": "보통",
+   "alt": "sherlock (OSINT 사용자명 검색)"
   },
   "stablyai/orca": {
    "desc_hash": "71b7a506b040",
@@ -631,7 +907,11 @@
    "pricing": "부분 유료",
    "auth": "로그인 필요",
    "pricing_note": "앱은 무료 · Claude Code 등 내 AI 구독은 별도 유료",
-   "auth_note": "Claude Code·Codex 등 구독 계정 로그인 필요"
+   "auth_note": "Claude Code·Codex 등 구독 계정 로그인 필요",
+   "why_hot": "내 구독(Claude Code·Grok·Codex)으로 에이전트 봇 함대를 돌리는 데스크톱·모바일 앱 — 구독 재활용 컨셉.",
+   "caveat": "앱은 무료지만 AI 구독은 별도 유료 — 다계정 사용은 각 제공사 약관 확인이 필요하다.",
+   "difficulty": "보통",
+   "alt": "pingdotgg/t3code, ccch1mneyyy/dsh-Go"
   },
   "thedotmack/claude-mem": {
    "desc_hash": "e560fbaa55ef",
@@ -640,7 +920,11 @@
    "pricing": "무료",
    "auth": "로그인 필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "Claude Code·Codex·Gemini 등 에이전트 로그인 필요"
+   "auth_note": "Claude Code·Codex·Gemini 등 에이전트 로그인 필요",
+   "why_hot": "세션이 끝나도 기억을 이어 주는 영구 컨텍스트 플러그인 — 대화를 압축해 다음 세션에 다시 주입.",
+   "caveat": "모든 세션 내용을 저장하는 구조라 개인정보·기밀 코드 유입에 주의하고 저장 위치를 확인해야 한다.",
+   "difficulty": "보통",
+   "alt": "mksglu/context-mode"
   },
   "thesysdev/openui": {
    "desc_hash": "193d307274e0",
@@ -649,7 +933,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "로컬 사용 불필요 · LLM 연동 시 API 키 필요"
+   "auth_note": "로컬 사용 불필요 · LLM 연동 시 API 키 필요",
+   "why_hot": "생성형 UI(Generative UI) 오픈 표준 — LLM이 UI 컴포넌트를 직접 렌더하는 흐름을 겨냥.",
+   "caveat": "표준·SDK 성숙도를 봐야 하고, 프로덕션 적용 전 렌더 성능·접근성 검증이 필요하다.",
+   "difficulty": "보통",
+   "alt": "Vercel AI SDK UI, CopilotKit"
   },
   "torvalds/linux": {
    "desc_hash": "4af855be3468",
@@ -658,7 +946,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "GPL-2.0 오픈소스 — 무료",
-   "auth_note": "소스 빌드·사용에 계정·키 불필요"
+   "auth_note": "소스 빌드·사용에 계정·키 불필요",
+   "why_hot": "리누스 토르발스의 리눅스 커널 소스 트리 — 모든 리눅스의 원본.",
+   "caveat": "커널 개발·빌드용 — 일반 사용자는 배포판 설치가 맞고, 커널 빌드 난이도는 높다.",
+   "difficulty": "어려움",
+   "alt": "실사용은 Ubuntu·Debian 등 배포판"
   },
   "trimstray/the-book-of-secret-knowledge": {
    "desc_hash": "5a332b34f95a",
@@ -667,7 +959,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "MIT 공개 모음집 — 무료",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "개발자·보안·데브옵스를 위한 꿀팁·치트시트·도구·블로그 모음 — 한 번에 훑기 좋은 자료.",
+   "caveat": "마지막 푸시가 2024-11로 오래돼 링크·도구가 낡았을 수 있다.",
+   "difficulty": "쉬움",
+   "alt": "awesome-selfhosted/awesome-selfhosted"
   },
   "unslothai/unsloth": {
    "desc_hash": "ce4a2ceff0f3",
@@ -676,7 +972,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "Apache-2.0 오픈소스 — 무료",
-   "auth_note": "로컬 GPU 학습 — 계정·키 불필요"
+   "auth_note": "로컬 GPU 학습 — 계정·키 불필요",
+   "why_hot": "LLM·확산 모델을 적은 VRAM으로 로컬 파인튜닝·실행 — Qwen·DeepSeek·Gemma·FLUX 지원.",
+   "caveat": "로컬 GPU가 필수이고, 모델마다 지원 여부·양자화 요구가 달라 확인이 필요하다.",
+   "difficulty": "어려움",
+   "alt": "Hugging Face PEFT/TRL, LLaMA-Factory"
   },
   "vinta/awesome-python": {
    "desc_hash": "0675ee98302e",
@@ -685,7 +985,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "무료 공개 목록",
-   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요",
+   "why_hot": "'파이썬으로 X를 하려면 뭘 써야 하지?'에 답하는 파이썬 도구 목록의 정석.",
+   "caveat": "목록에 실린 도구의 유지보수 상태는 별도로 확인해야 한다.",
+   "difficulty": "쉬움",
+   "alt": "TheAlgorithms/Python"
   },
   "wondelai/skills": {
    "desc_hash": "b31ddde2ba6f",
@@ -694,7 +998,11 @@
    "pricing": "무료",
    "auth": "선택",
    "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
-   "auth_note": "유료·무료 등급 AI 에이전트 어디서든 사용 가능"
+   "auth_note": "유료·무료 등급 AI 에이전트 어디서든 사용 가능",
+   "why_hot": "베스트셀러 책의 방법론을 에이전트 스킬 67종으로 옮긴 비즈니스·디자인·코드 문제해결 키트.",
+   "caveat": "책 방법론의 요약본이라 원서 대체는 아니고, 결과는 프롬프트 품질에 좌우된다.",
+   "difficulty": "쉬움",
+   "alt": "obra/superpowers"
   },
   "yt-dlp/yt-dlp": {
    "desc_hash": "66d6319fb44c",
@@ -703,7 +1011,11 @@
    "pricing": "무료",
    "auth": "불필요",
    "pricing_note": "Unlicense 오픈소스 — 무료",
-   "auth_note": "CLI 실행만 — 계정·키 불필요"
+   "auth_note": "CLI 실행만 — 계정·키 불필요",
+   "why_hot": "youtube-dl을 계승한 기능 풍부한 CLI 다운로더 — 많은 사이트 지원과 SponsorBlock 통합.",
+   "caveat": "사이트 약관·저작권을 지켜야 하고, 플랫폼 차단 시 잦은 업데이트로 대응해야 한다.",
+   "difficulty": "보통",
+   "alt": "youtube-dl (구버전)"
   }
  }
 }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""De0 Research GitRank v2 — GitHub 트렌딩 / 오픈소스 순위 수집기.
+"""De0 Research GitRank v3 — GitHub 트렌딩 / 오픈소스 순위 수집기.
 
 수집 섹션
   - daily     : https://github.com/trending?since=daily   (HTML 파싱)
@@ -12,8 +12,11 @@
 v2 보강
   - 모든 리포에 GitHub REST API(`/repos/{owner}/{repo}`)로 license / avatar_url / topics /
     pushed_at / open_issues_count 보강(토큰 있으면 5,000 req/hr, 없으면 gh CLI → 비인증 fallback).
-  - data/ko_cache.json 의 한국어 한 줄 설명(desc_ko)과 이용 요금·인증·카테고리 보정을 병합.
-    캐시에 없는 새 리포는 설명·분류 휴리스틱으로 채우고, 이전 trending.json 의 값을 재사용한다.
+  - data/ko_cache.json 의 한국어 한 줄 설명(desc_ko)·디제로 한줄평(why_hot, caveat, difficulty, alt)과
+    이용 요금·인증·카테고리 보정을 병합. 캐시에 없는 새 리포는 휴리스틱으로 채우고,
+    이전 trending.json 의 값을 재사용한다.
+  - 일별 스타 추이용 star_history(최근 14일, 날짜 → {full_name: stars_total})를
+    trending.json 안에 누적한다(워크플로가 trending.json 만 커밋해도 이어짐).
   - 전일 스냅샷 대비 순위 변동(rank_delta: +면 상승, -면 하락, null)과 신규(is_new) 계산.
     스냅샷은 trending.json 의 `snapshots`(최근 14일)에 함께 저장해(워크플로가 trending.json 만
     커밋해도 다음 날 비교가 이어짐) `data/history/YYYY-MM-DD.json` 에도 기록한다.
@@ -49,7 +52,7 @@ HISTORY_DIR = os.path.join(DATA_DIR, "history")
 KO_CACHE_PATH = os.path.join(DATA_DIR, "ko_cache.json")
 KST = timezone(timedelta(hours=9))
 UA = "De0-GitRank-Trending-Fetcher/2.0 (+https://github.com/Baro222/de0-gitrank)"
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 SECTIONS = ("daily", "weekly", "monthly", "overall", "ai_skills")
 SNAPSHOT_KEEP_DAYS = 14
 
@@ -74,6 +77,7 @@ DEFAULT_LANG_COLOR = "#4F6B63"
 CATEGORIES = ("AI·에이전트", "개발도구", "문서·데이터", "영상·디자인", "보안", "웹·인프라", "기타")
 PRICING_VALUES = ("무료", "부분 유료", "미확인")
 AUTH_VALUES = ("불필요", "선택", "로그인 필요", "API 키 필요", "미확인")
+DIFFICULTY_VALUES = ("쉬움", "보통", "어려움")
 
 # 표준 라이선스 → 화면 라벨 (SPDX)
 LICENSE_LABELS = {
@@ -494,6 +498,42 @@ def heuristic_desc_ko(it: dict) -> str:
     return f"{lang} 기반 {subj} — 자세한 설명은 상세 보기에서 영문 원문으로 확인하세요."
 
 
+def heuristic_difficulty(it: dict) -> str:
+    """설치 난이도 — 새 리포(캐시 없음)용 안전한 기본값."""
+    cat = it.get("category")
+    au = it.get("auth")
+    if cat == "문서·데이터":
+        return "쉬움"
+    if cat == "보안":
+        return "어려움"
+    if au == "불필요":
+        return "쉬움" if cat in ("개발도구", "AI·에이전트", "영상·디자인") else "보통"
+    if cat in ("웹·인프라", "개발도구") and au in ("API 키 필요", "로그인 필요"):
+        return "보통"
+    return "보통"
+
+
+def heuristic_why_hot(it: dict) -> str:
+    cat = it.get("category") or "오픈소스"
+    stars = int(it.get("stars_total") or 0)
+    if stars > 0:
+        return f"최근 GitHub 트렌딩에서 주목받은 {cat} 프로젝트 — 누적 스타 {stars:,}개."
+    return f"최근 GitHub 트렌딩에서 주목받은 {cat} 프로젝트."
+
+
+def heuristic_caveat(it: dict) -> str:
+    lic = it.get("license")
+    if not lic or lic == "NOASSERTION":
+        return "라이선스가 표준으로 표기되지 않음 — 사용 전 저장소 원문 확인 필요."
+    if it.get("auth") == "API 키 필요":
+        return "실행에 API 키가 필요 — 발급·요금 정책 확인 필요."
+    if it.get("auth") == "로그인 필요":
+        return "AI 코딩 에이전트·서비스 로그인이 필요."
+    if it.get("pricing") == "부분 유료":
+        return "클라우드·유료 기능 별도 — 무료 범위 확인 필요."
+    return "세부 요구 사항·라이선스는 저장소 문서 확인 필요."
+
+
 def apply_ko_and_classify(data: dict, prev_map: dict[str, dict]) -> None:
     cache = load_ko_cache()
     hits = 0
@@ -549,6 +589,19 @@ def apply_ko_and_classify(data: dict, prev_map: dict[str, dict]) -> None:
             if not ko:
                 ko = heuristic_desc_ko(it)
             it["desc_ko"] = ko
+
+            # --- v3: 디제로 한줄평(왜 떴나 · 주의점 · 설치 난이도 · 대체/유사) ---
+            # 캐시 → 이전 trending.json → 휴리스틱 순으로 채운다(신규 리포도 항상 값이 있음).
+            why = (entry.get("why_hot") or prev.get("why_hot") or "").strip()
+            it["why_hot"] = why or heuristic_why_hot(it)
+            it["why_hot_source"] = "cache" if entry.get("why_hot") else ("prev" if prev.get("why_hot") else "heuristic")
+            cav = (entry.get("caveat") or prev.get("caveat") or "").strip()
+            it["caveat"] = cav or heuristic_caveat(it)
+            it["caveat_source"] = "cache" if entry.get("caveat") else ("prev" if prev.get("caveat") else "heuristic")
+            diff = entry.get("difficulty") if entry.get("difficulty") in DIFFICULTY_VALUES else (
+                prev.get("difficulty") if prev.get("difficulty") in DIFFICULTY_VALUES else None)
+            it["difficulty"] = diff or heuristic_difficulty(it)
+            it["alt"] = (entry.get("alt") or prev.get("alt") or "").strip()
     print(f"[ko] cache hits {hits}, heuristic {misses}")
 
 
@@ -604,7 +657,42 @@ def apply_deltas(data: dict, snaps: dict[str, dict], today: str) -> tuple[str | 
     return prev_date, baseline
 
 
-def write_snapshot(today: str, data: dict, updated_at_kst: str, snaps: dict[str, dict]) -> None:
+def today_star_map(data: dict) -> dict[str, int]:
+    """오늘 스냅샷 기준 리포별 누적 스타 수."""
+    out: dict[str, int] = {}
+    for sec in SECTIONS:
+        for it in data.get(sec) or []:
+            fn = it["full_name"]
+            if fn not in out and it.get("stars_total") is not None:
+                out[fn] = int(it["stars_total"])
+    return out
+
+
+def load_star_history(existing: dict) -> dict[str, dict[str, int]]:
+    """star_history: data/history/*.json 의 stars → trending.json star_history 순으로 병합."""
+    hist: dict[str, dict[str, int]] = {}
+    raw = existing.get("star_history") or {}
+    if isinstance(raw, dict):
+        for d, mp in raw.items():
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d)) and isinstance(mp, dict):
+                hist[str(d)] = {str(k): int(v) for k, v in mp.items() if isinstance(v, (int, float))}
+    if os.path.isdir(HISTORY_DIR):
+        for fn in sorted(os.listdir(HISTORY_DIR)):
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", fn):
+                continue
+            try:
+                with open(os.path.join(HISTORY_DIR, fn), encoding="utf-8") as f:
+                    j = json.load(f)
+                stars = j.get("stars")
+                if isinstance(stars, dict) and stars:
+                    hist[fn[:10]] = {str(k): int(v) for k, v in stars.items() if isinstance(v, (int, float))}
+            except Exception:  # noqa: BLE001
+                continue
+    return hist
+
+
+def write_snapshot(today: str, data: dict, updated_at_kst: str, snaps: dict[str, dict],
+                   star_history: dict[str, dict[str, int]] | None = None) -> dict[str, dict[str, int]]:
     snap = {s: [it["full_name"] for it in (data.get(s) or [])] for s in SECTIONS}
     snaps[today] = snap
     # 최근 14일만 유지
@@ -612,14 +700,21 @@ def write_snapshot(today: str, data: dict, updated_at_kst: str, snaps: dict[str,
         snaps.pop(d, None)
     data["_snapshots"] = snaps
 
+    hist = dict(star_history or {})
+    hist[today] = today_star_map(data)
+    for d in sorted(hist)[:-SNAPSHOT_KEEP_DAYS]:
+        hist.pop(d, None)
+    data["_star_history"] = hist
+
     os.makedirs(HISTORY_DIR, exist_ok=True)
     hp = os.path.join(HISTORY_DIR, f"{today}.json")
     tmp = hp + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump({"date": today, "updated_at_kst": updated_at_kst, "sections": snap}, f,
+        json.dump({"date": today, "updated_at_kst": updated_at_kst, "sections": snap, "stars": hist[today]}, f,
                   ensure_ascii=False, indent=1)
         f.write("\n")
     os.replace(tmp, hp)
+    return hist
 
 
 # --------------------------------------------------------------------------- #
@@ -708,8 +803,9 @@ def main() -> int:
     data["categories"] = collect_categories(data)
     data["total_unique"] = len({it["full_name"] for k in SECTIONS for it in (data.get(k) or [])})
 
-    # 4) 오늘 스냅샷 저장 (history 파일 + snapshots)
-    write_snapshot(today, data, updated_at_kst, snaps)
+    # 4) 오늘 스냅샷 저장 (history 파일 + snapshots + star_history)
+    star_history = load_star_history(existing)
+    star_history = write_snapshot(today, data, updated_at_kst, snaps, star_history)
 
     ordered = {
         "schema": SCHEMA_VERSION,
@@ -724,6 +820,7 @@ def main() -> int:
         "languages": data["languages"],
         "categories": data["categories"],
         "snapshots": data["_snapshots"],
+        "star_history": data["_star_history"],
         "daily": data["daily"],
         "weekly": data["weekly"],
         "monthly": data["monthly"],

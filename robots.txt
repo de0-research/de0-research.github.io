@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baro222.github.io/de0-gitrank/sitemap.xml
