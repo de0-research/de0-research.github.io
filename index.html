@@ -1,108 +1,181 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>De0 Research · GitRank — GitHub 트렌딩 & 오픈소스 순위</title>
-  <meta name="description" content="De0 Research가 매일 11시와 23시에 갱신하는 GitHub 트렌딩(일간·주간·월간)과 누적 스타, AI 에이전트·스킬 리포지토리 순위.">
-  <meta name="theme-color" content="#121E1B">
+  <title>De0 Research · GitRank — GitHub 트렌딩 &amp; 오픈소스 순위</title>
+  <meta name="description" content="De0 Research가 매일 11시와 23시에 갱신하는 GitHub 트렌딩(오늘·이번 주·이번 달·전체 기간)과 누적 스타 랭킹, AI 에이전트·스킬 리포지토리를 한국어 설명과 함께 한눈에.">
+  <meta name="theme-color" content="#F7FAF8">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="De0 Research · GitRank — GitHub 트렌딩 & 오픈소스 순위">
-  <meta property="og:description" content="오늘 GitHub에서 가장 많이 보인 프로젝트와 누적 스타 순위, AI·스킬 트렌드를 한 화면에서.">
+  <meta property="og:title" content="De0 Research · GitRank — GitHub 트렌딩 &amp; 오픈소스 순위">
+  <meta property="og:description" content="오늘 GitHub에서 가장 많이 보인 프로젝트를 한국어로. 아바타·메달·순위 변동·라이선스·이용 요금·인증 조건까지 한 화면에.">
   <meta property="og:site_name" content="De0 Research · GitRank">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://avatars.githubusercontent.com">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('de0-gitrank-theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { /* ignore */ }
+    })();
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#repoList">순위 목록으로 건너뛰기</a>
+  <a class="skip-link" href="#repoArea">순위 목록으로 건너뛰기</a>
 
-  <header class="site-header">
-    <div class="container">
-      <div class="brand-row">
-        <div class="brand">
-          <span class="brand-mark" aria-hidden="true">D0</span>
-          <div class="brand-text">
-            <span class="brand-name">De0 Research</span>
-            <span class="brand-sub">GitRank</span>
-          </div>
+  <header class="topbar">
+    <div class="topbar-inner wrap">
+      <a class="brand" href="./" aria-label="De0 Research GitRank 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2.2c.6 4.5 2.7 6.7 7.2 7.4v1.8c-4.5.7-6.6 2.9-7.2 7.4-.6-4.5-2.7-6.7-7.2-7.4V9.6c4.5-.7 6.6-2.9 7.2-7.4Z"/><circle cx="18.9" cy="4.6" r="1.4"/><circle cx="5.1" cy="19.4" r="1.1"/></svg>
+        </span>
+        <span class="brand-text"><span class="brand-de0">De0</span><span class="brand-git">GitRank</span></span>
+      </a>
+
+      <nav class="mainnav" id="mainNav" aria-label="주요 메뉴">
+        <button class="navtab is-active" type="button" data-tab="trending">트렌딩</button>
+        <button class="navtab" type="button" data-tab="search">전체 검색</button>
+        <button class="navtab" type="button" data-tab="ai">AI · Skills</button>
+        <button class="navtab" type="button" data-tab="star">스타 랭킹</button>
+        <button class="navtab" type="button" data-tab="saved">저장함 <span class="nav-count" data-count="saved">0</span></button>
+      </nav>
+
+      <div class="topbar-tools">
+        <div class="search-field">
+          <svg class="search-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M10.5 3a7.5 7.5 0 0 1 5.96 12.05l4.245 4.245-1.41 1.41-4.245-4.245A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+          <input id="searchInput" type="search" placeholder="리포지토리·한국어 설명 검색" autocomplete="off" spellcheck="false" aria-label="리포지토리 검색">
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
         </div>
-        <div class="updated" id="updatedAt" aria-live="polite">데이터 불러오는 중…</div>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="라이트 / 다크 모드 전환" aria-pressed="false">
+          <svg class="ico-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-15h1v3.2h-2V2Zm0 16.8h1V22h-2v-3.2ZM2 11h3.2v2H2v-2Zm16.8 0H22v2h-3.2v-2ZM4.9 5.3l1.4-1.4 2.3 2.3-1.4 1.4-2.3-2.3Zm10.5 12.1 1.4-1.4 2.3 2.3-1.4 1.4-2.3-2.3Zm5.7-12.1-2.3 2.3-1.4-1.4 2.3-2.3 1.4 1.4ZM6.3 17.4l1.4 1.4-2.3 2.3-1.4-1.4 2.3-2.3Z"/></svg>
+          <svg class="ico-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5 8.7 8.7 0 1 0 20.5 14.6Z"/></svg>
+        </button>
       </div>
-
-      <h1 class="site-title">GitHub 트렌딩 &amp; 오픈소스 순위</h1>
-      <p class="site-lead">오늘 GitHub에서 가장 많이 주목받은 프로젝트와 누적 스타 상위, AI 에이전트·스킬 트렌드를 한 화면에서 확인합니다.</p>
-
-      <section class="kpi-grid" id="kpiGrid" aria-label="요약 지표"></section>
     </div>
   </header>
 
-  <main class="container">
-    <nav class="tabs" id="tabs" role="tablist" aria-label="순위 구분">
-      <button class="tab" role="tab" type="button" data-tab="daily" aria-selected="true">일간 트렌딩 <span class="tab-count" data-count="daily"></span></button>
-      <button class="tab" role="tab" type="button" data-tab="weekly" aria-selected="false">주간 트렌딩 <span class="tab-count" data-count="weekly"></span></button>
-      <button class="tab" role="tab" type="button" data-tab="monthly" aria-selected="false">월간 트렌딩 <span class="tab-count" data-count="monthly"></span></button>
-      <button class="tab" role="tab" type="button" data-tab="overall" aria-selected="false">누적 스타 TOP <span class="tab-count" data-count="overall"></span></button>
-      <button class="tab" role="tab" type="button" data-tab="ai_skills" aria-selected="false">AI · Skills <span class="tab-count" data-count="ai_skills"></span></button>
-      <button class="tab" role="tab" type="button" data-tab="saved" aria-selected="false">저장함 <span class="tab-count" data-count="saved"></span></button>
-    </nav>
-
-    <section class="controls" aria-label="검색과 필터">
-      <div class="search-box">
-        <label class="sr-only" for="searchInput">리포지토리 검색</label>
-        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10.5 3a7.5 7.5 0 0 1 5.96 12.05l4.245 4.245-1.41 1.41-4.245-4.245A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
-        <input id="searchInput" type="search" placeholder="리포지토리·설명·언어 검색" autocomplete="off" spellcheck="false">
+  <main class="wrap">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="hero-date">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3V2Zm12 8H5v9h14v-9ZM5 8h14V6H5v2Z"/></svg>
+          <span id="heroDate">날짜 불러오는 중…</span>
+        </p>
+        <h1 class="hero-title" id="heroTitle">오늘의 GitHub 트렌딩</h1>
+        <p class="hero-lead" id="heroLead">전 세계 개발자가 주목한 프로젝트를 한국어로 한눈에 — De0 Research · GitRank</p>
+        <dl class="hero-stats" id="heroStats" aria-label="요약 지표"></dl>
       </div>
-      <div class="sort-box">
-        <label class="sr-only" for="sortSelect">정렬</label>
-        <select id="sortSelect">
-          <option value="rank">순위순</option>
-          <option value="period">기간 증가순</option>
-          <option value="total">누적 스타순</option>
+      <div class="hero-art">
+        <img src="assets/hero_banner.png" alt="별과 궤도, 코드 브래킷, 상승하는 빛의 그래프가 어우러진 De0 Research GitRank 히어로 일러스트" width="1280" height="548" decoding="async">
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="기간 전환과 필터">
+      <div class="period-tabs" id="periodTabs" role="tablist" aria-label="기간">
+        <button class="period is-active" type="button" role="tab" aria-selected="true" data-period="daily">오늘</button>
+        <button class="period" type="button" role="tab" aria-selected="false" data-period="weekly">이번 주</button>
+        <button class="period" type="button" role="tab" aria-selected="false" data-period="monthly">이번 달</button>
+        <button class="period" type="button" role="tab" aria-selected="false" data-period="overall">전체 기간</button>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <select id="filterLang" class="sel" aria-label="언어 필터"><option value="__all__">언어 · 전체</option></select>
+        <select id="filterPricing" class="sel" aria-label="이용 요금 필터"><option value="__all__">이용 요금 · 전체</option></select>
+        <select id="filterAuth" class="sel" aria-label="인증 여부 필터"><option value="__all__">인증 여부 · 전체</option></select>
+        <select id="filterCategory" class="sel" aria-label="카테고리 필터"><option value="__all__">카테고리 · 전체</option></select>
+        <select id="sortSelect" class="sel sel--sort" aria-label="정렬">
+          <option value="rank">정렬 · 순위</option>
+          <option value="total">정렬 · 누적 스타</option>
+          <option value="period">정렬 · 기간 증가</option>
         </select>
+        <button class="reset-btn" id="resetFilters" type="button" hidden>필터 초기화</button>
       </div>
-      <div class="lang-chips" id="langChips" role="group" aria-label="언어 필터"></div>
     </section>
 
-    <section class="chart-panel" id="chartPanel" aria-labelledby="chartTitle">
-      <div class="chart-head">
-        <h2 class="chart-title" id="chartTitle">TOP 10</h2>
+    <section class="chart-card" aria-label="TOP 10 분석">
+      <button class="chart-head" id="chartToggle" type="button" aria-expanded="false" aria-controls="chartBody">
+        <span class="chart-badge">TOP 10 분석</span>
+        <span class="chart-summary" id="chartSummary">분석을 불러오는 중…</span>
+        <span class="chart-cta"><span id="chartCtaText">펼치기</span>
+          <svg class="chev" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 15.5 4.9 8.4l1.4-1.4L12 12.7l5.7-5.7 1.4 1.4L12 15.5Z"/></svg>
+        </span>
+      </button>
+      <div class="chart-body" id="chartBody" hidden>
+        <h3 class="chart-title" id="chartTitle"></h3>
         <p class="chart-sub" id="chartSub"></p>
+        <div class="chart-wrap" id="chartWrap" role="img" aria-label="TOP 10 가로 막대 차트"></div>
+        <p class="chart-source" id="chartSource"></p>
       </div>
-      <div class="chart-wrap" id="chartWrap" role="img" aria-label="TOP 10 가로 막대 차트"></div>
-      <p class="chart-source" id="chartSource"></p>
     </section>
 
-    <section aria-labelledby="listHeading">
-      <div class="list-head">
-        <h2 class="list-title" id="listHeading">순위 목록</h2>
-        <span class="list-meta" id="listMeta"></span>
+    <section class="list-section" id="repoArea" aria-labelledby="listHeading">
+      <div class="list-bar">
+        <div class="list-bar-left">
+          <h2 class="list-title" id="listHeading">오늘의 트렌딩</h2>
+          <span class="list-meta" id="listMeta"></span>
+        </div>
+        <div class="list-bar-right">
+          <span class="updated" id="updatedAt" aria-live="polite">데이터 불러오는 중…</span>
+        </div>
       </div>
-      <ol class="repo-list" id="repoList"></ol>
+
+      <div class="table-card" id="tableCard">
+        <table class="repo-table" id="repoTable">
+          <thead>
+            <tr>
+              <th class="th th-rank" scope="col"><button class="th-btn" type="button" data-sort="rank">순위</button></th>
+              <th class="th th-proj" scope="col">프로젝트</th>
+              <th class="th th-lang" scope="col">언어</th>
+              <th class="th th-lic" scope="col">라이선스 · 이용</th>
+              <th class="th th-auth" scope="col">인증 · 키</th>
+              <th class="th th-stars" scope="col"><button class="th-btn" type="button" data-sort="total">누적 스타</button></th>
+              <th class="th th-period" scope="col"><button class="th-btn" type="button" data-sort="period" id="periodColBtn">오늘 증가</button></th>
+              <th class="th th-save" scope="col">저장</th>
+            </tr>
+          </thead>
+          <tbody id="repoTbody"></tbody>
+        </table>
+      </div>
+
+      <div class="card-list" id="cardList"></div>
+
       <div class="empty-state" id="emptyState" hidden></div>
       <div class="load-error" id="loadError" hidden>
-        <p>데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</p>
-        <button type="button" id="retryBtn">다시 시도</button>
+        <p>데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p>
+        <button type="button" id="retryBtn" class="btn btn--primary">다시 시도</button>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
+    <div class="wrap footer-inner">
       <div class="footer-top">
         <div class="footer-brand">
-          <span class="brand-name">De0 Research</span>
-          <span class="footer-tag">GitRank</span>
+          <span class="brand-mark brand-mark--sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 2.2c.6 4.5 2.7 6.7 7.2 7.4v1.8c-4.5.7-6.6 2.9-7.2 7.4-.6-4.5-2.7-6.7-7.2-7.4V9.6c4.5-.7 6.6-2.9 7.2-7.4Z"/></svg>
+          </span>
+          <span class="footer-brand-name">De0 Research <em>GitRank</em></span>
         </div>
-        <p class="footer-note">출처: GitHub Trending · GitHub REST API. 자동 갱신: 매일 11:00 · 23:00 (KST).</p>
+        <p class="footer-note">출처: GitHub Trending · GitHub REST API · 자동 갱신 매일 11:00 · 23:00 (KST)</p>
       </div>
       <div class="footer-dm">
         <p class="footer-dm-title">De0 Research 비공개 채널 입장 문의</p>
-        <p class="footer-dm-body">인스타그램 <a href="https://www.instagram.com/de0_research/" target="_blank" rel="noopener noreferrer">@de0_research</a> 또는 스레드 <a href="https://www.threads.com/@baroro_20" target="_blank" rel="noopener noreferrer">@baroro_20</a> 로 DM 주세요.</p>
+        <p class="footer-dm-body">인스타그램 <a href="https://www.instagram.com/de0_research/" target="_blank" rel="noopener noreferrer">@de0_research</a> · 스레드 <a href="https://www.threads.com/@baroro_20" target="_blank" rel="noopener noreferrer">@baroro_20</a> DM</p>
       </div>
-      <p class="footer-copy">이 페이지의 순위는 GitHub 공개 데이터를 기준으로 하며, 갱신 시점에 따라 달라질 수 있습니다.</p>
+      <p class="footer-copy">이 페이지의 순위는 GitHub 공개 데이터를 기준으로 하며, 갱신 시점에 따라 달라질 수 있습니다. 이용 요금·인증 조건은 공개된 라이선스·설명·토픽을 바탕으로 자동 분류한 참고 정보입니다.</p>
     </div>
   </footer>
+
+  <dialog class="modal" id="repoModal" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" type="button" aria-label="상세 닫기">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4L12 13.4 6.4 19 5 17.6 10.6 12 5 6.4 6.4 5Z"/></svg>
+      </button>
+      <div id="modalContent"></div>
+    </div>
+  </dialog>
 
   <script src="app.js" defer></script>
 </body>

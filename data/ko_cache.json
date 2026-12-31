@@ -1,0 +1,709 @@
+{
+ "version": 1,
+ "updated_at_kst": "2027-01-01 00:01 KST",
+ "note": "GitRank v2 한국어 설명·이용 요금·인증·카테고리 캐시. scripts/fetch_trending.py 가 우선 사용한다.",
+ "entries": {
+  "0x0funky/agent-sprite-forge": {
+   "desc_hash": "797d8a761c04",
+   "desc_ko": "요청 한 줄로 2D 게임 캐릭터·맵·게임까지 만들어 주는 에이전트 스킬.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "996icu/996.ICU": {
+   "desc_hash": "7e39507c644d",
+   "desc_ko": "과로 문화에 맞선 개발자 연대 996.ICU 저장소.",
+   "category": "기타",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "공개 캠페인 저장소 — 무료",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "BaaRai/ARTEX": {
+   "desc_hash": "4f7bc29a6751",
+   "desc_ko": "증거 기반 결과를 내는 자율 AI 모의 침투 테스트 시스템.",
+   "category": "보안",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "AGPL-3.0 오픈소스 — 무료",
+   "auth_note": "모의 침투 에이전트 구동에 LLM API 키 필요"
+  },
+  "BitterSecurity/Decepticon": {
+   "desc_hash": "339409d64065",
+   "desc_ko": "레드팀을 위한 자율 해킹 에이전트.",
+   "category": "보안",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "자율 해킹 에이전트 구동에 LLM API 키 필요"
+  },
+  "DietrichGebert/ponytail": {
+   "desc_hash": "ff2e23908d2c",
+   "desc_ko": "AI 에이전트를 방에서 제일 게으른 시니어 개발자처럼 생각하게 만드는 스킬.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "EbookFoundation/free-programming-books": {
+   "desc_hash": "ed51172122ea",
+   "desc_ko": "무료로 볼 수 있는 프로그래밍 책·강의 목록.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "CC-BY-4.0 공개 목록 — 무료",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "Gamer92000/echo-dot-assist": {
+   "desc_hash": "3cf86f2a3705",
+   "desc_ko": "에코 도트를 클라우드 없이 로컬 홈어시스턴트 음성 위성으로 바꾸는 데몬.",
+   "category": "웹·인프라",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "로컬 Home Assistant 연동 — 클라우드 계정 불필요"
+  },
+  "Graphify-Labs/graphify": {
+   "desc_hash": "31acc2e491f1",
+   "desc_ko": "코드베이스·문서·SQL·PDF를 질의 가능한 지식 그래프로 바꾸는 스킬.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "Claude Code·Cursor·Codex·Gemini CLI 로그인 필요"
+  },
+  "JuliusBrussee/caveman": {
+   "desc_hash": "db63c4ffb83e",
+   "desc_ko": "토큰은 적게, 답은 짧게 — 원문은 복원 가능한 코딩 에이전트용 압축 스킬·프록시.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "KeygraphHQ/shannon": {
+   "desc_hash": "fa781262b5dd",
+   "desc_ko": "웹 앱·API 소스를 분석해 실제 공격으로 취약점을 증명하는 AI 모의해커.",
+   "category": "보안",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "AGPL-3.0 오픈소스 — 도구 자체는 무료",
+   "auth_note": "취약점 분석 실행에 LLM 모델 API 키 필요"
+  },
+  "Leonxlnx/cinetic": {
+   "desc_hash": "d595b1abf864",
+   "desc_ko": "코딩 에이전트가 지휘해 코드로 만드는 시네마틱 런치 필름·모션 디자인.",
+   "category": "영상·디자인",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "Leonxlnx/taste-skill": {
+   "desc_hash": "aff7b3ac9496",
+   "desc_ko": "평범한 AI 페이지 대신 아트 디렉션·레퍼런스·브라우저 검증으로 센스를 입혀 주는 스킬.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex·Cursor 로그인 필요"
+  },
+  "MengTo/Skills": {
+   "desc_hash": "9ad646e87eb9",
+   "desc_ko": "디자이너·빌더를 위한 Codex·Claude·Cursor용 에이전트 스킬.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Codex·Claude·Cursor 등 에이전트 계정 필요(무료 등급 포함)"
+  },
+  "NousResearch/hermes-agent": {
+   "desc_hash": "198a4e0aceec",
+   "desc_ko": "함께 성장하는 AI 에이전트 Hermes.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "오픈소스 — 무료",
+   "auth_note": "LLM 모델 API 키 필요"
+  },
+  "OpenBMB/MiniCPM-o": {
+   "desc_hash": "abf28b946830",
+   "desc_ko": "보고·듣고·말하면서 생각하고 행동하는 멀티모달 모델.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "Apache-2.0 오픈소스 · 모델 가중치 무료",
+   "auth_note": "로컬·자체 서버 실행 — 계정·키 불필요"
+  },
+  "Panniantong/Agent-Reach": {
+   "desc_hash": "8b4bb2ab08c4",
+   "desc_ko": "X·레딧·유튜브·GitHub까지 AI 에이전트가 읽고 검색하게 하는 CLI. API 요금 0원.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "설치만 하면 사용 — API 키 불필요"
+  },
+  "Shubhamsaboo/awesome-llm-apps": {
+   "desc_hash": "7666cd17ce29",
+   "desc_ko": "무료·오픈소스 AI 에이전트·스킬·RAG 앱 100선.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "예제 앱 실행에 LLM API 키 필요"
+  },
+  "TheAlgorithms/Python": {
+   "desc_hash": "06ca75cc990e",
+   "desc_ko": "파이썬으로 구현한 모든 알고리즘 모음.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "로컬 실행 — 계정·키 불필요"
+  },
+  "Thysrael/Horizon": {
+   "desc_hash": "b2dad401ee45",
+   "desc_ko": "노이즈는 줄이고 신호만 골라 주는 개인용 AI 뉴스 레이더.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "뉴스 요약에 LLM API 키 필요"
+  },
+  "VoltAgent/awesome-design-md": {
+   "desc_hash": "18145aab765a",
+   "desc_ko": "유명 브랜드 디자인 시스템을 DESIGN.md로 정리한 모음 — 코딩 에이전트에 넣으면 UI를 맞춰 만듭니다.",
+   "category": "영상·디자인",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 무료",
+   "auth_note": "DESIGN.md 파일을 복사해 쓰는 방식 — 키 불필요"
+  },
+  "Wan-Video/Wan2.2": {
+   "desc_hash": "21750ab74112",
+   "desc_ko": "오픈소스 대규모 영상 생성 모델 Wan 2.2.",
+   "category": "영상·디자인",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "Apache-2.0 오픈소스 · 모델 가중치 무료",
+   "auth_note": "로컬·자체 GPU 실행 — 계정·키 불필요"
+  },
+  "addyosmani/agent-skills": {
+   "desc_hash": "c79b06a14a52",
+   "desc_ko": "애디 오스마니가 만든 프로덕션급 AI 코딩 에이전트 엔지니어링 스킬.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex·Cursor 로그인 필요"
+  },
+  "affaan-m/ECC": {
+   "desc_hash": "d66bfb7fddfa",
+   "desc_ko": "Claude Code·Codex·Cursor를 위한 에이전트 하네스 성능 최적화 시스템(스킬·기억·보안).",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex·Cursor 로그인 필요"
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "desc_hash": "2660424f2c19",
+   "desc_ko": "캐릭터 시트·포즈·의상 참고 자료 1,000종을 모은 AI 캐릭터 레퍼런스 갤러리.",
+   "category": "영상·디자인",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "로컬 ComfyUI는 불필요 · 이미지 생성 모델 키는 선택"
+  },
+  "anomalyco/opencode": {
+   "desc_hash": "31c246287242",
+   "desc_ko": "오픈소스 코딩 에이전트 OpenCode.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "모델 제공사 API 키·계정 필요"
+  },
+  "anthropics/skills": {
+   "desc_hash": "7a0cd29d2890",
+   "desc_ko": "앤트로픽의 에이전트 스킬 공식 공개 저장소.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "공개 저장소 — 무료",
+   "auth_note": "Claude 계정·Claude Code 로그인 필요"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+   "desc_hash": "cef7943a7fbb",
+   "desc_ko": "내 서버에 직접 호스팅할 수 있는 무료 네트워크 서비스·웹 앱 목록.",
+   "category": "웹·인프라",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "무료 공개 목록",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "bytedance/deer-flow": {
+   "desc_hash": "50bd347fe66f",
+   "desc_ko": "리서치·코딩·제작까지 수 분~수 시간 작업을 맡아 하는 슈퍼에이전트 하네스.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "실행에 LLM 모델 API 키 필요"
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "desc_hash": "958bbd3f78ef",
+   "desc_ko": "DeepSeek·Claude Code·Codex를 휴대폰에서 돌리거나 PC를 원격 조종하는 앱.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "AGPL-3.0 오픈소스 — 무료",
+   "auth_note": "로컬 모델은 불필요 · DeepSeek 등 모델 API 키는 선택"
+  },
+  "codecrafters-io/build-your-own-x": {
+   "desc_hash": "71ff5ffe8cb1",
+   "desc_ko": "좋아하는 기술을 밑바닥부터 직접 만들며 배우는 튜토리얼 모음.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "무료 공개 학습 자료",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "cursor/plugins": {
+   "desc_hash": "695dbcaf9d5c",
+   "desc_ko": "Cursor 플러그인 규격과 공식 플러그인.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "플러그인 공개 — 무료",
+   "auth_note": "Cursor 계정 로그인 필요"
+  },
+  "deepseek-ai/deepseek-harness": {
+   "desc_hash": "1fe01d789143",
+   "desc_ko": "딥시크의 에이전트 하네스 — 모든 것이 플러그인.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "딥시크 등 모델 API 키 필요"
+  },
+  "donnemartin/system-design-primer": {
+   "desc_hash": "e56248a65d64",
+   "desc_ko": "대규모 시스템 설계와 시스템 디자인 인터뷰를 준비하는 학습서(Anki 카드 포함).",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "무료 공개 학습 자료",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "farion1231/cc-switch": {
+   "desc_hash": "e518d704da85",
+   "desc_ko": "Claude Code·Codex·OpenCode 등을 한곳에서 관리하는 올인원 데스크톱 도우미.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "앱 자체는 불필요 · 전환할 에이전트 계정(Claude Code 등)은 필요"
+  },
+  "firecrawl/firecrawl": {
+   "desc_hash": "3aeac9bf692d",
+   "desc_ko": "AI 에이전트가 웹을 읽고 검색할 수 있게 해 주는 크롤링·스크래핑 인프라.",
+   "category": "웹·인프라",
+   "pricing": "부분 유료",
+   "auth": "선택",
+   "pricing_note": "셀프 호스팅 무료 · 클라우드 API는 유료 크레딧",
+   "auth_note": "클라우드 API는 키 필요 · 셀프 호스팅은 불필요"
+  },
+  "freeCodeCamp/freeCodeCamp": {
+   "desc_hash": "291b033a1f9a",
+   "desc_ko": "무료로 수학·프로그래밍·전산학을 배우는 freeCodeCamp 오픈소스 커리큘럼과 코드베이스.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "BSD-3-Clause · 커리큘럼 무료",
+   "auth_note": "학습은 불필요 · 인증 취득 시 무료 계정 로그인"
+  },
+  "garrytan/gstack": {
+   "desc_hash": "8eaef89d738e",
+   "desc_ko": "에이전트가 쓴 코드를 믿고 배포하게 해 주는 리뷰·QA·위험 명령 가드·PR 증거 키트.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "google-gemini/demolab": {
+   "desc_hash": "fab723618bcb",
+   "desc_ko": "제미나이 모델 데모를 만들고 재현하는 데 쓰는 스킬·프롬프트·스크립트.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "제미나이 API 키 필요"
+  },
+  "google-gemini/gemini-skills": {
+   "desc_hash": "7a6b989146c7",
+   "desc_ko": "제미나이 API·SDK·모델 활용을 위한 공식 스킬 모음.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "제미나이 API 키 필요"
+  },
+  "google/or-tools": {
+   "desc_hash": "5781d57701ee",
+   "desc_ko": "구글이 공개한 조합 최적화·운영 연구(OR) 라이브러리.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "라이브러리 설치만으로 사용 — 계정·키 불필요"
+  },
+  "hatchet-dev/hatchet": {
+   "desc_hash": "ba1705569f76",
+   "desc_ko": "백그라운드 작업·AI 에이전트·내구성 있는 워크플로를 돌리는 오케스트레이션 엔진.",
+   "category": "웹·인프라",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "MIT 오픈소스 — 셀프 호스팅 무료(클라우드는 유료)",
+   "auth_note": "셀프 호스팅 불필요 · Hatchet Cloud는 로그인 필요"
+  },
+  "heygen-com/hyperframes": {
+   "desc_hash": "bb2f44051e63",
+   "desc_ko": "HTML을 쓰면 MP4로 렌더되는 오픈소스 AI 영상 편집기(HeyGen).",
+   "category": "영상·디자인",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "로컬 렌더링 불필요 · 에이전트·클라우드 사용 시 계정 필요"
+  },
+  "jesdga95/basalt": {
+   "desc_hash": "fad27d725264",
+   "desc_ko": "엔비디아 Blackwell GPU에 최적화된 로컬 LLM 추론 엔진.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "로컬 GPU 추론 — 계정·키 불필요"
+  },
+  "jwasham/coding-interview-university": {
+   "desc_hash": "15e1a1b52397",
+   "desc_ko": "소프트웨어 엔지니어가 되기 위한 컴퓨터 과학 학습 계획 전체.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "CC-BY-SA 공개 학습 계획 — 무료",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "kalil0321/reverse-api-engineer": {
+   "desc_hash": "90775160ac6c",
+   "desc_ko": "아무 웹사이트나 타입 있는 API 클라이언트로 바꿔 주는 역공학 도구.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "langbot-app/LangBot": {
+   "desc_hash": "9aa3ef77bdef",
+   "desc_ko": "디스코드·슬랙·텔레그램 등 채팅방에서 일하는 AI 에이전트 봇 플랫폼.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "LLM·메신저 봇 토큰(API 키) 필요"
+  },
+  "mattpocock/skills": {
+   "desc_hash": "678bb0dc68b5",
+   "desc_ko": "Matt Pocock이 직접 쓰는 실전 엔지니어링 에이전트 스킬 모음.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "스킬 파일을 복사해 붙이는 방식 — 이 저장소 자체는 계정·키 불필요"
+  },
+  "mksglu/context-mode": {
+   "desc_hash": "5215fcafe556",
+   "desc_ko": "도구 출력이 코딩 에이전트 컨텍스트를 잡아먹지 않게 막아 주는 로컬 플러그인(SQLite 검색).",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "무료 로컬 플러그인 — 텔레메트리 없음",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "morluto/rea": {
+   "desc_hash": "766dc739be46",
+   "desc_ko": "앱 동작부터 네이티브 바이너리까지 무엇이든 리버스 엔지니어링하는 도구 모음.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "CLI 단독 사용 가능 · 에이전트와 함께 쓸 때 로그인 필요"
+  },
+  "multica-ai/andrej-karpathy-skills": {
+   "desc_hash": "187308e6999f",
+   "desc_ko": "안드레이 카파시의 LLM 코딩 함정 관찰을 담은 CLAUDE.md 한 파일.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "무료 공개 파일(CLAUDE.md)",
+   "auth_note": "Claude Code 로그인 필요"
+  },
+  "n8n-io/n8n": {
+   "desc_hash": "7b9108075f80",
+   "desc_ko": "네이티브 AI 기능을 갖춘 페어코드 워크플로 자동화 플랫폼(400+ 연동).",
+   "category": "웹·인프라",
+   "pricing": "부분 유료",
+   "auth": "선택",
+   "pricing_note": "셀프 호스팅 무료 · 클라우드는 유료 플랜",
+   "auth_note": "셀프 호스팅 불필요 · 클라우드·외부 연동은 계정·키 선택"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "desc_hash": "ff16416607cc",
+   "desc_ko": "여러 플랫폼의 프로 UI/UX 설계를 도와주는 디자인 인텔리전스 스킬.",
+   "category": "영상·디자인",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "nilbuild/developer-roadmap": {
+   "desc_hash": "9b458d5f3abc",
+   "desc_ko": "개발자 커리어 성장을 돕는 인터랙티브 로드맵·가이드.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "무료 공개 학습 로드맵",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "obra/superpowers": {
+   "desc_hash": "178ca8e4047c",
+   "desc_ko": "실제로 통하는 에이전틱 스킬 프레임워크이자 소프트웨어 개발 방법론.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex 등 코딩 에이전트 로그인(구독)으로 동작"
+  },
+  "openai/plugins": {
+   "desc_hash": "e287152cdd0a",
+   "desc_ko": "OpenAI 플러그인 공식 모음.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "플러그인 공개 — 무료",
+   "auth_note": "사용에 OpenAI 계정·API 키 필요"
+  },
+  "openclaw/openclaw": {
+   "desc_hash": "ab4f1755c7d2",
+   "desc_ko": "어떤 OS·플랫폼에서도 실제로 일을 해내는 AI 에이전트.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "API 키 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "AI 모델 연동에 API 키 필요"
+  },
+  "opendatalab/MinerU": {
+   "desc_hash": "dc2bbb6266c7",
+   "desc_ko": "PDF·오피스 문서를 LLM이 읽기 좋은 마크다운·JSON으로 바꿔 주는 파서.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "오픈소스 — 로컬 문서 변환 무료",
+   "auth_note": "로컬 실행 — 계정·API 키 불필요"
+  },
+  "paperclipai/paperclip": {
+   "desc_hash": "8fdddaebdc75",
+   "desc_ko": "직장에서 에이전트를 관리하는 오픈소스 앱.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "셀프 호스팅 불필요 · 연동할 에이전트·모델 키 선택"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+   "desc_hash": "fbde7384f782",
+   "desc_ko": "UEFI 단계에서 엔비디아 GPU 성능 제한을 푸는 언락 도구(RTX 20~40 시리즈).",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "GPL-2.0 오픈소스 — 무료",
+   "auth_note": "로컬 펌웨어 도구 — 계정·키 불필요"
+  },
+  "pingdotgg/t3code": {
+   "desc_hash": "3f7484b15223",
+   "desc_ko": "어느 컴퓨터·휴대폰에서든 Claude Code·Codex를 조종하는 에이전트 컨트롤 앱.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex 계정 로그인 필요"
+  },
+  "practical-tutorials/project-based-learning": {
+   "desc_hash": "b6e42559b662",
+   "desc_ko": "프로젝트를 직접 만들며 배우는 튜토리얼 큐레이션.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 공개 목록 — 무료",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "public-apis/public-apis": {
+   "desc_hash": "442439aca4c2",
+   "desc_ko": "무료로 쓸 수 있는 공개 API를 모은 목록.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 공개 목록 — 무료",
+   "auth_note": "목록 읽기는 불필요 — 각 API 키는 서비스별 별도"
+  },
+  "react/react": {
+   "desc_hash": "7cd89f0334f3",
+   "desc_ko": "웹과 네이티브 UI를 만드는 리액트 라이브러리.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "설치 즉시 사용 — 계정·키 불필요"
+  },
+  "sergebulaev/linkedin-skills": {
+   "desc_hash": "fa90c9cf4934",
+   "desc_ko": "LinkedIn 글쓰기·댓글·피드 분석·발행 주기를 도와주는 Claude 스킬 12종.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "LinkedIn 계정과 Claude Code 로그인 필요"
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "desc_hash": "b0943e183863",
+   "desc_ko": "바이브 코딩에서 에이전틱 엔지니어링으로 가는 Claude Code 실전 모음.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code 로그인 필요"
+  },
+  "shinyobjectz/raea": {
+   "desc_hash": "b1f6d72bd875",
+   "desc_ko": "말로 시키면 영상·모션 그래픽·3D·게임을 내 GPU로 렌더하는 엔진.",
+   "category": "영상·디자인",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "오픈소스 — 내 GPU 로컬 렌더링 무료",
+   "auth_note": "에이전트 지시 시 로그인 필요 · 직접 스크립트로 쓰면 불필요"
+  },
+  "sickn33/agentic-awesome-skills": {
+   "desc_hash": "ddb1f045faf2",
+   "desc_ko": "Claude Code·Codex·Cursor·Gemini CLI용 재사용 에이전트 스킬 4,000여 종.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "Claude Code·Codex·Cursor·Gemini CLI 로그인 필요"
+  },
+  "sindresorhus/awesome": {
+   "desc_hash": "8c7b72a61d95",
+   "desc_ko": "온갖 주제의 멋진 목록(awesome list)을 모은 목록의 목록.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "CC0 공개 목록 — 무료",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "soxoj/maigret": {
+   "desc_hash": "cf1ed12972b8",
+   "desc_ko": "아이디 하나로 3만 개 사이트를 뒤지는 OSINT 신원 추적 도구.",
+   "category": "보안",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "공개 페이지만 조회 — 계정·키 불필요"
+  },
+  "stablyai/orca": {
+   "desc_hash": "71b7a506b040",
+   "desc_ko": "내 구독(Claude Code·Codex 등)으로 에이전트 봇 함대를 돌리는 데스크톱·모바일 앱.",
+   "category": "AI·에이전트",
+   "pricing": "부분 유료",
+   "auth": "로그인 필요",
+   "pricing_note": "앱은 무료 · Claude Code 등 내 AI 구독은 별도 유료",
+   "auth_note": "Claude Code·Codex 등 구독 계정 로그인 필요"
+  },
+  "thedotmack/claude-mem": {
+   "desc_hash": "e560fbaa55ef",
+   "desc_ko": "세션이 끝나도 기억을 이어 주는 영구 컨텍스트 플러그인.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "로그인 필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "Claude Code·Codex·Gemini 등 에이전트 로그인 필요"
+  },
+  "thesysdev/openui": {
+   "desc_hash": "193d307274e0",
+   "desc_ko": "생성형 UI(Generative UI)를 위한 오픈 표준.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "로컬 사용 불필요 · LLM 연동 시 API 키 필요"
+  },
+  "torvalds/linux": {
+   "desc_hash": "4af855be3468",
+   "desc_ko": "리누스 토르발스의 리눅스 커널 소스 트리.",
+   "category": "웹·인프라",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "GPL-2.0 오픈소스 — 무료",
+   "auth_note": "소스 빌드·사용에 계정·키 불필요"
+  },
+  "trimstray/the-book-of-secret-knowledge": {
+   "desc_hash": "5a332b34f95a",
+   "desc_ko": "개발자·보안·데브옵스를 위한 꿀팁·치트시트·도구·블로그 모음.",
+   "category": "문서·데이터",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "MIT 공개 모음집 — 무료",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "unslothai/unsloth": {
+   "desc_hash": "ce4a2ceff0f3",
+   "desc_ko": "LLM·확산 모델을 로컬에서 학습·실행하게 해 주는 고속 파인튜닝 라이브러리.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "Apache-2.0 오픈소스 — 무료",
+   "auth_note": "로컬 GPU 학습 — 계정·키 불필요"
+  },
+  "vinta/awesome-python": {
+   "desc_hash": "0675ee98302e",
+   "desc_ko": "'파이썬으로 X를 하려면 뭘 써야 하지?'에 답하는 파이썬 도구 목록의 정석.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "무료 공개 목록",
+   "auth_note": "읽기만 하면 됨 — 계정·키 불필요"
+  },
+  "wondelai/skills": {
+   "desc_hash": "b31ddde2ba6f",
+   "desc_ko": "베스트셀러 책의 방법론을 에이전트 스킬 67종으로 옮긴 비즈니스·디자인·코드 문제해결 키트.",
+   "category": "AI·에이전트",
+   "pricing": "무료",
+   "auth": "선택",
+   "pricing_note": "MIT 라이선스 오픈소스 — 코드·로컬 실행 무료",
+   "auth_note": "유료·무료 등급 AI 에이전트 어디서든 사용 가능"
+  },
+  "yt-dlp/yt-dlp": {
+   "desc_hash": "66d6319fb44c",
+   "desc_ko": "기능이 풍부한 커맨드라인 오디오·영상 다운로더.",
+   "category": "개발도구",
+   "pricing": "무료",
+   "auth": "불필요",
+   "pricing_note": "Unlicense 오픈소스 — 무료",
+   "auth_note": "CLI 실행만 — 계정·키 불필요"
+  }
+ }
+}
